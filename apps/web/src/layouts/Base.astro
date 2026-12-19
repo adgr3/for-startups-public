@@ -114,6 +114,45 @@ const fullTitle = title.includes('For Startups') ? title : `${title} · For Star
         data-cf-beacon={JSON.stringify({ token: analyticsToken })}
       ></script>
     )}
+    {/* Countdowns are filled on the client so a static build cannot freeze
+        “Pozostało X dni” at build time. Dates use Europe/Warsaw calendar days. */}
+    <script is:inline>
+      (() => {
+        const DAY = 86400000;
+        const partsFmt = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit',
+        });
+        const dayOf = (value) => {
+          const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(value || '').split('|')[0].trim());
+          return match ? Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])) : null;
+        };
+        const todayWarsaw = () => {
+          const parts = partsFmt.formatToParts(new Date());
+          const get = (type) => Number(parts.find((part) => part.type === type).value);
+          return Date.UTC(get('year'), get('month') - 1, get('day'));
+        };
+        const daysTo = (value) => {
+          const day = dayOf(value);
+          return day === null ? null : Math.round((day - todayWarsaw()) / DAY);
+        };
+        const fill = (attribute) => {
+          document.querySelectorAll('[' + attribute + ']').forEach((element) => {
+            const days = daysTo(element.getAttribute(attribute));
+            const out = element.querySelector('[data-countdown-days]');
+            if (days === null || days < 0) {
+              element.hidden = true;
+              return;
+            }
+            if (out) out.textContent = String(days);
+          });
+        };
+        const run = () => {
+          fill('data-countdown-until');
+          fill('data-countdown-opens');
+        };
+        run();
+      })();
+    </script>
   </body>
 </html>
 <style is:global>

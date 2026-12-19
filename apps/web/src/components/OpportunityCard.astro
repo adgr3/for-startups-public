@@ -6,7 +6,7 @@ import {
   COMPANY_STAGE_LABELS, FUNDING_STAGE_LABELS, TIMESTAMP_LABELS, label,
 } from '../lib/labels.js';
 import { isRealSource, unknownSet } from '../lib/catalog.js';
-import { formatDeadline, formatStamp, daysRemaining, startsInDays } from '../lib/format.js';
+import { formatDeadline, formatStamp } from '../lib/format.js';
 
 export interface Props { item: any; now?: Date; detail?: boolean; }
 const { item, now = new Date(), detail = false } = Astro.props;
@@ -46,10 +46,12 @@ const applicationUrl = typeof item.application_url === 'string' && /^https?:\/\/
   ? item.application_url
   : null;
 
-const remaining = daysRemaining(closesAt, now);
-const startsIn = startsInDays(opensAt, now);
 const isUpcomingConfirmed = item.status === 'UPCOMING_CONFIRMED';
 const isExpectedRecurrence = item.status === 'EXPECTED_RECURRENCE';
+// FS-QUALITY-001 v2: a continuous recruitment carries the declared state
+// NOT_APPLICABLE (no bounded closing deadline); an open recruitment without a
+// known deadline is declared UNKNOWN and renders as “nieznany”.
+const closesIsContinuous = closesAt === 'NOT_APPLICABLE' || item.status === 'ROLLING';
 
 const searchText = [
   item.title, item.summary_pl, item.provider?.name,
@@ -103,17 +105,22 @@ const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
     ? <p class="summary-pl">{item.summary_pl}</p>
     : benefitDescriptions.length > 0 && <p class="summary-pl">{benefitDescriptions[0]}</p>}
 
-  {(isUpcomingConfirmed || isExpectedRecurrence) && startsIn !== null && (
-    <p class={`countdown ${isExpectedRecurrence ? 'expected' : ''}`}>
+  {/* Countdowns are computed in the browser: a static build must never freeze
+      “Pozostało X dni” at the build timestamp. The date itself is always shown
+      in the facts list, so the page stays truthful without JavaScript. */}
+  {(isUpcomingConfirmed || isExpectedRecurrence) && opensAt && (
+    <p class={`countdown ${isExpectedRecurrence ? 'expected' : ''}`} data-countdown-opens={opensAt}>
       {isExpectedRecurrence
-        ? `Spodziewany nabór — historycznie za ${startsIn} dni (nieoficjalne)`
-        : `Nabór rusza za ${startsIn} ${startsIn === 1 ? 'dzień' : startsIn < 5 ? 'dni' : 'dni'}`}
+        ? <>Spodziewany nabór — historycznie za <span data-countdown-days>—</span> dni (nieoficjalne)</>
+        : <>Nabór rusza za <span data-countdown-days>—</span> dni</>}
     </p>
   )}
-  {!isExpectedRecurrence && remaining !== null && item.status !== 'CLOSED' && (
-    <p class="countdown">Pozostało {remaining} {remaining === 1 ? 'dzień' : remaining < 5 ? 'dni' : 'dni'} na złożenie wniosku</p>
+  {!isExpectedRecurrence && closesAt && !closesIsContinuous && item.status !== 'CLOSED' && (
+    <p class="countdown" data-countdown-until={closesAt}>
+      Pozostało <span data-countdown-days>—</span> dni na złożenie wniosku
+    </p>
   )}
-  {isExpectedRecurrence && startsIn === null && (
+  {isExpectedRecurrence && !opensAt && (
     <p class="countdown expected">Termin otwarcia nieznany — na podstawie wcześniejszych edycji</p>
   )}
 
@@ -125,17 +132,42 @@ const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
 
     <dt>Koniec naboru</dt>
     <dd>{closesAt
-      ? <span>{formatDeadline(closesAt, closesPrecision)}</span>
-      : <span class="unknown">nieznany</span>}</dd>
+      ? (closesIsContinuous
+        ? <span title="Nabór ciągły — bez terminu granicznego (stan NOT_APPLICABLE)">ciągły nabór</span>
+        : <span>{formatDeadline(closesAt, closesPrecision)}</span>)
+      : (item.status === 'ROLLING' ? <span>ciągły</span> : <span class="unknown">nieznany</span>)}</dd>
+
+    {item.dates?.deadline_conflict && (
+      <><dt>Rozbieżność terminu</dt>
+      <dd>
+        Obowiązuje <strong>{formatDeadline(item.dates.deadline_conflict.binding, 'DATE')}</strong>.
+        {' '}{item.dates.deadline_conflict.note}{' '}
+        {item.dates.deadline_conflict.sources.map((source: any) => (
+          <a href={source.url} target="_blank" rel="noopener">{source.label} ({source.date})</a>
+        ))}
+      </dd></>
+    )}
 
     <dt>Korzyści</dt>
     <dd>{displayBenefits.length ? displayBenefits.map((b: string) => label(BENEFIT_LABELS, b)).join(', ') : <span class="unknown">nieznane</span>}</dd>
 
+    <dt>Opłata</dt>
+    <dd>{item.economics?.application_fee === 'PAID'
+      ? (item.economics?.application_fee_details || 'płatna')
+      : item.economics?.application_fee === 'FREE'
+        ? 'bezpłatna'
+        : <span class="unknown">nieznana{item.economics?.application_fee_reason ? ` — ${item.economics.application_fee_reason}` : ''}</span>}</dd>
+
     <dt>Dla kogo</dt>
     <dd>{applicants.length ? applicants.map((a: string) => label(APPLICANT_LABELS, a)).join(', ') : <span class="unknown">nieznane</span>}</dd>
 
+    <dt>Region</dt>
+    <dd>{item.eligibility?.region && item.eligibility.region !== 'NIEUSTALONE'
+      ? item.eligibility.region
+      : <span class="unknown">nieustalony{item.eligibility?.region_reason ? ` — ${item.eligibility.region_reason}` : ''}</span>}</dd>
+
     <dt>Forma prawna</dt>
-    <dd>{legalForms.length ? legalForms.map((l: string) => label(LEGAL_FORM_LABELS, l)).join(', ') : <span class="unknown">nieznana</span>}</dd>
+    <dd>{legalForms.length ? legalForms.map((l: string) => label(LEGAL_FORM_LABELS, l)).join(', ') : <span class="unknown">nieznana{item.eligibility?.legal_form_reason ? ` — ${item.eligibility.legal_form_reason}` : ''}</span>}</dd>
 
     <dt>Finansowanie</dt>
     <dd>{fundingStages.length ? fundingStages.map((f: string) => label(FUNDING_STAGE_LABELS, f)).join(', ') : <span class="unknown">nieznane</span>}</dd>

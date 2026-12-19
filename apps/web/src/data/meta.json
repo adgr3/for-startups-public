@@ -1,13 +1,13 @@
 {
-  "digest": "0d94f941e33c434d7006c2f4807fe1655f3cf3eeec28a505b0b7e008e132bcaf",
-  "generated_at": "2026-11-01T18:36:13.723514+00:00",
-  "item_count": 60,
+  "digest": "344d3850b62bc236a81187db3e0c22d20c8dd462242a3620e5f181cc86c4058d",
+  "generated_at": "2026-12-19T19:59:45.967326+00:00",
+  "item_count": 49,
   "status_counts": {
-    "OPEN": 20,
-    "CLOSED": 13,
-    "ROLLING": 18,
-    "UNKNOWN": 7,
-    "UPCOMING_CONFIRMED": 2
+    "CLOSED": 14,
+    "ROLLING": 17,
+    "OPEN": 16,
+    "UPCOMING_CONFIRMED": 1,
+    "UNKNOWN": 1
   },
   "source": "prod-pipeline-catalog-current",
   "site_url": "https://for-startups.pages.dev",

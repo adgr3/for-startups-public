@@ -12,7 +12,7 @@
       "CORPORATE_PILOT",
       "GRANT"
     ],
-    "status": "OPEN",
+    "status": "CLOSED",
     "geography": {
       "scope": "POLAND",
       "eligible_countries": [],
@@ -298,7 +298,7 @@
       "source_kind": "EVIDENCE"
     },
     "lifecycle": {
-      "status": "OPEN",
+      "status": "CLOSED",
       "basis": "AUTHORITATIVE_PAGE",
       "announced": false,
       "base_status": "OPEN",
@@ -325,7 +325,7 @@
     },
     "field_freshness": {
       "version": "field-freshness-v2.3",
-      "recheck_cadence": "DAILY",
+      "recheck_cadence": "WEEKLY",
       "last_verified_at": null,
       "fields": {
         "application_deadline": {
@@ -359,15 +359,15 @@
       },
       "worst_state": "UNKNOWN"
     },
-    "summary_pl": "Instrument współfinansowania EIT Food wspiera startupy z branży agro-food, pomagając im ograniczyć ryzyko projektów pilotażowych oraz promując innowacje i współpracę z liderami przemysłu. Jest to program z zakresu dofinansowania (CASH_GRANT), skierowany do startupów. Kwota dofinansowania nie została podana. Termin zakończenia zgłoszeń to 2026-11-30, a status jest OPEN.",
-    "summary_pl_source_hash": "44bbb65404788a83e639f799345bd19d",
+    "summary_pl": null,
+    "summary_pl_source_hash": "37614268befd725ac05defcd21cf8f05",
     "freshness": {
       "version": "freshness-v1",
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -882,46 +882,46 @@
       "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
       "fields": {
         "application_deadline": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "application_open_at": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "lifecycle_status": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "benefit_amount": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "applicant_eligibility": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         }
       },
       "counts": {
-        "AGING": 5
+        "STALE": 5
       },
-      "worst_state": "AGING"
+      "worst_state": "STALE"
     },
     "summary_pl": null,
     "summary_pl_source_hash": "8b309447161b4e4eaf26a3e8a5d5724d",
     "freshness": {
       "version": "freshness-v1",
-      "state": "AGING",
-      "rule": "age>3d",
-      "age_days": 10,
+      "state": "STALE",
+      "rule": "age>14d",
+      "age_days": 58,
       "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "warning": true
     }
   },
   {
@@ -1285,8 +1285,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -1625,8 +1625,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -1978,8 +1978,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -2396,8 +2396,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -2883,8 +2883,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -3315,8 +3315,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -3660,8 +3660,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -4373,310 +4373,46 @@
       "last_verified_at": "2026-10-22T16:59:31.674729+00:00",
       "fields": {
         "application_deadline": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "application_open_at": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "lifecycle_status": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "benefit_amount": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "applicant_eligibility": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         }
       },
       "counts": {
-        "AGING": 5
+        "STALE": 5
       },
-      "worst_state": "AGING"
+      "worst_state": "STALE"
     },
     "summary_pl": "IFIRMA Startup Contest 2026 to konkurs prowadzony przez Silesian Startup Foundation, w którym mogą startować podmioty prowadzące działalność gospodarczą zarejestrowaną w Polsce, założone nie wcześniej niż 1 stycznia 2021 roku. Startup musi posiadać co najmniej działające MVP, które można przetestować z użytkownikami, albo produkt lub usługę funkcjonującą już na rynku, oraz wykorzystywać AI jako istotny element rozwiązania (zarówno startupy AI-native, jak i AI-enabled). Wszyscy finaliści otrzymują promocję na stronie konkursu i w mediach oraz publikację po konkursie, a nagroda główna to 5 000 zł finansowane przez IFIRMA, dostęp VIP na konferencję, udział w Executive Meetup, pakiety biznesowe i e-commerce oraz 2h mentoringu biznesowego. Zgłoszenia przyjmowane są od 2026-09-07 do 2026-10-04, a każdy uczestnik może przesłać jedno zgłoszenie konkursowe.",
     "summary_pl_source_hash": "c077328797dd43a9863b59c1afd2184c",
     "freshness": {
       "version": "freshness-v1",
-      "state": "AGING",
-      "rule": "age>3d",
-      "age_days": 10,
+      "state": "STALE",
+      "rule": "age>14d",
+      "age_days": 58,
       "last_checked_at": "2026-10-22T16:59:31.674729+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-2017440730e1b81a9c50",
-    "title": "Sentry for Startups - Terminal",
-    "provider": {
-      "name": "UNKNOWN",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://sentry.io/for/startups",
-    "application_url": null,
-    "opportunity_types": [
-      "MARKET_ACCESS"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "UNKNOWN",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "CUSTOMER_ACCESS",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://sentry.io/for/startups",
-        "authority": "PRIMARY",
-        "supports": [
-          "benefit_types",
-          "canonical_url",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-2017440730e1b81a9c50",
-        "identity_key": "url:https://sentry.io/for/startups",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-22T16:55:21.011773+00:00",
-        "updated_at": "2026-10-22T16:55:21.011773+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://sentry.io/for/startups"
-        ],
-        "provider_titles": []
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://sentry.io/for/startups"
-      ],
-      "config_references": [],
-      "field_provenance": {
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-4538b3666c36f576b5a1",
-            "decision_id": "decision-be18fabd38a0cc43abad",
-            "source_id": "sentry_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.011773+00:00",
-            "evidence": [
-              {
-                "reference": "page.line",
-                "quote": "Customers"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-4538b3666c36f576b5a1",
-            "decision_id": "decision-be18fabd38a0cc43abad",
-            "source_id": "sentry_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.011773+00:00",
-            "evidence": [
-              {
-                "reference": "page.url",
-                "quote": "https://sentry.io/for/startups/"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-4538b3666c36f576b5a1",
-            "decision_id": "decision-be18fabd38a0cc43abad",
-            "source_id": "sentry_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.011773+00:00",
-            "evidence": [
-              {
-                "reference": "page.title",
-                "quote": "Sentry for Startups - Terminal"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-be18fabd38a0cc43abad",
-          "candidate_id": "candidate-4538b3666c36f576b5a1",
-          "classification_id": "bootstrap-classification-aa0586920df8aaf16289",
-          "event_id": "inventory-7c79dca2c17a8c84c1c3",
-          "source_id": "sentry_startups",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "8d1e209ab23ae539213d44d5e555116160f0d310a096cf60b8729ee845e94ef9",
-          "applied_at": "2026-10-22T16:55:21.011773+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-22T16:55:21.011773+00:00",
-      "last_changed_at": "2026-10-22T16:55:21.011773+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "sentry-for-startups-terminal-ff9acece",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "3098a38c76faacfc435a3751bb203b34",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "warning": true
     }
   },
   {
@@ -5300,8 +5036,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -5668,293 +5404,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-285bae1d59ad0b0caeac",
-    "title": "Fundusze Europejskie dla Polski Wschodniej (FEPW)",
-    "provider": {
-      "name": "Ministerstwo Funduszy i Polityki Regionalnej",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://polskawschodnia.gov.pl/instytucje-w-programie-fepw",
-    "application_url": null,
-    "opportunity_types": [
-      "OTHER"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "POLAND",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "OTHER",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://polskawschodnia.gov.pl/instytucje-w-programie-fepw",
-        "authority": "PRIMARY",
-        "supports": [
-          "canonical_url",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "MEDIUM",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-285bae1d59ad0b0caeac",
-        "identity_key": "url:https://polskawschodnia.gov.pl/instytucje-w-programie-fepw",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-01T09:07:57.266275+00:00",
-        "updated_at": "2026-10-01T09:07:57.266275+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://polskawschodnia.gov.pl/instytucje-w-programie-fepw"
-        ],
-        "provider_titles": [
-          "ministerstwo funduszy i polityki regionalnej\u0000fundusze europejskie dla polski wschodniej (fepw)"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://polskawschodnia.gov.pl/instytucje-w-programie-fepw"
-      ],
-      "config_references": [
-        "source.geography"
-      ],
-      "field_provenance": {
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-d914ca9d4f9e96c150bf",
-            "decision_id": "decision-992f30314d7f5b5bf6a0",
-            "source_id": "lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.266275+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://polskawschodnia.gov.pl/instytucje-w-programie-fepw/"
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-d914ca9d4f9e96c150bf",
-            "decision_id": "decision-992f30314d7f5b5bf6a0",
-            "source_id": "lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.266275+00:00",
-            "evidence": [
-              {
-                "reference": "source.geography",
-                "quote": "PL"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-d914ca9d4f9e96c150bf",
-            "decision_id": "decision-992f30314d7f5b5bf6a0",
-            "source_id": "lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.266275+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Serwisem zarządza Ministerstwo Funduszy i Polityki Regionalnej"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-d914ca9d4f9e96c150bf",
-            "decision_id": "decision-992f30314d7f5b5bf6a0",
-            "source_id": "lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.266275+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Fundusze Europejskie dla Polski Wschodniej"
-              },
-              {
-                "reference": "snapshot.current.title",
-                "quote": "Fundusze Europejskie dla Polski Wschodniej"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-992f30314d7f5b5bf6a0",
-          "candidate_id": "candidate-d914ca9d4f9e96c150bf",
-          "classification_id": "bootstrap-classification-39e8a11a7a4a5735719d",
-          "event_id": "inventory-lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9-7272ffadb1a7",
-          "source_id": "lead-polskawschodnia-gov-pl-instytucje-w-programie-fepw-e99aacb9",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "f12eeadd0bdf6b6d9d256b200628fa979a110210b0f07cfeecba08dd4b112301",
-          "applied_at": "2026-10-01T09:07:57.266275+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-01T09:07:57.266275+00:00",
-      "last_changed_at": "2026-10-01T09:07:57.266275+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "fundusze-europejskie-dla-polski-wschodniej-fepw-e99aacb9",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": "Fundusze Europejskie dla Polski Wschodniej (FEPW) to program Ministerstwa Funduszy i Polityki Regionalnej. W dostarczonych danych nie podano informacji o rodzaju wsparcia, kryteriach kwalifikacji ani terminach. Status programu jest nieokreślony.",
-    "summary_pl_source_hash": "2aab76546f72098fdd152f792dfd3da2",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -6791,8 +6242,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -7327,363 +6778,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-413173ca181d2fcd626b",
-    "title": "European Startup and Scaleup Hubs pilot HORIZON-EIE-2026-02-CONNECT-01",
-    "provider": {
-      "name": "European Innovation Council and SMEs Executive Agency (EISMEA)",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en",
-    "application_url": null,
-    "opportunity_types": [
-      "GRANT",
-      "MENTORING"
-    ],
-    "status": "CLOSED",
-    "geography": {
-      "scope": "EU",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "CASH_GRANT",
-        "amount_min": 18.0,
-        "amount_max": 18.0,
-        "currency": "EUR",
-        "description": "The call funds a network of around 10-18 European Startup and Scaleup Hubs (ESSHs) that open their ecosystems, talent, corporates, capital, infrastructure, facilities and mentoring to local and non-local startups and scaleups."
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": "2025-12-12",
-      "application_deadline_at": "2026-03-10T17:00",
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en",
-        "authority": "OFFICIAL_PUBLIC",
-        "supports": [
-          "application_deadline",
-          "application_open_at",
-          "benefit_summary",
-          "canonical_url",
-          "lifecycle_status",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "MEDIUM",
-      "basis": "VERIFICATION_ACT",
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00"
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-413173ca181d2fcd626b",
-        "identity_key": "url:https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en",
-        "version": 4,
-        "status": "CLOSED",
-        "created_at": "2026-10-02T20:14:52.955984+00:00",
-        "updated_at": "2026-10-22T16:55:21.146807+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en"
-        ],
-        "provider_titles": [
-          "european innovation council and smes executive agency (eismea)\u0000european startup and scaleup hubs pilot"
-        ]
-      },
-      "unknown_fields": [
-        "application_url",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_url",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "history_versions": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "evidence_urls": [
-        "https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en"
-      ],
-      "config_references": [
-        "source.categories",
-        "source.geography"
-      ],
-      "field_provenance": {
-        "application_deadline": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Deadline date 10 March 2026, 17:00 (CET)"
-              }
-            ]
-          }
-        ],
-        "application_open_at": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Publication date 12 December 2025"
-              }
-            ]
-          }
-        ],
-        "benefit_summary": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Available budget: €20 million"
-              }
-            ]
-          }
-        ],
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "source.categories",
-                "quote": "GRANT"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://eismea.ec.europa.eu/funding-opportunities/calls-proposals/european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-connect-01_en"
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "source.geography",
-                "quote": "EU"
-              }
-            ]
-          }
-        ],
-        "lifecycle_status": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Status Closed"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "European Innovation Council and SMEs Executive Agency (EISMEA)"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-41426959345c3bd9060c",
-            "decision_id": "decision-d218ae93e2fff6709d31",
-            "source_id": "essh_pilot",
-            "version": 1,
-            "applied_at": "2026-10-02T20:14:52.955984+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "European Startup and Scaleup Hubs pilot (HORIZON-EIE-2026-02-CONNECT-01)"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-d218ae93e2fff6709d31",
-          "candidate_id": "candidate-41426959345c3bd9060c",
-          "classification_id": "bootstrap-classification-8f34772bdada874f53d1",
-          "event_id": "inventory-essh_pilot-f769b221110b",
-          "source_id": "essh_pilot",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "60fca337f8e9a959587626789f1bd2541cdbf3c338b6674c2ccd0d30db9ef4e0",
-          "applied_at": "2026-10-02T20:14:52.955984+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "CLOSED",
-      "basis": "AUTHORITATIVE_PAGE",
-      "announced": false,
-      "base_status": "CLOSED",
-      "opens_at": "2025-12-12",
-      "opens_at_precision": "DATE",
-      "closes_at": "2026-03-10T17:00",
-      "closes_at_precision": "DATETIME",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-02T20:14:52.955984+00:00",
-      "last_changed_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
-      "opens_at": "2025-12-12",
-      "closes_at": "2026-03-10T17:00"
-    },
-    "slug": "european-startup-and-scaleup-hubs-pilot-horizon-eie-2026-02-93f7be63",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
-      "fields": {
-        "application_deadline": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "AGING": 5
-      },
-      "worst_state": "AGING"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "484f35b809c1d15699cba3d23e79a035",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "AGING",
-      "rule": "age>3d",
-      "age_days": 10,
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -8294,8 +7390,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -8801,8 +7897,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -9567,8 +8663,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -9947,358 +9043,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-5af308c00cc9e301026a",
-    "title": "Fundusze Europejskie dla Nowoczesnej Gospodarki",
-    "provider": {
-      "name": "Ministerstwo Funduszy i Polityki Regionalnej",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://nowoczesnagospodarka.gov.pl/nabory-w-programie-feng",
-    "application_url": null,
-    "opportunity_types": [
-      "GRANT"
-    ],
-    "status": "OPEN",
-    "geography": {
-      "scope": "POLAND",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "CASH_GRANT",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": "The programme publishes current calls for applications, schedules and project selection criteria for applicants under Fundusze Europejskie dla Nowoczesnej Gospodarki."
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://nowoczesnagospodarka.gov.pl/nabory-w-programie-feng",
-        "authority": "PRIMARY",
-        "supports": [
-          "benefit_summary",
-          "canonical_url",
-          "lifecycle_status",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "MEDIUM",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-5af308c00cc9e301026a",
-        "identity_key": "url:https://funduszeeuropejskie.gov.pl/nabory-wnioskow",
-        "version": 2,
-        "status": "OPEN",
-        "created_at": "2026-10-01T09:07:57.253385+00:00",
-        "updated_at": "2026-10-01T09:07:57.262402+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://funduszeeuropejskie.gov.pl/nabory-wnioskow",
-          "https://nowoczesnagospodarka.gov.pl/nabory-w-programie-feng"
-        ],
-        "provider_titles": [
-          "ministerstwo funduszy i polityki regionalnej\u0000fundusze europejskie dla nowoczesnej gospodarki"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "history_versions": [
-        1,
-        2
-      ],
-      "evidence_urls": [
-        "https://nowoczesnagospodarka.gov.pl/nabory-w-programie-feng"
-      ],
-      "config_references": [
-        "source.categories",
-        "source.geography"
-      ],
-      "field_provenance": {
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-            "decision_id": "decision-e2d68f417850ff017197",
-            "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.253385+00:00",
-            "evidence": [
-              {
-                "reference": "source.categories",
-                "quote": "GRANT"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-            "decision_id": "decision-e2d68f417850ff017197",
-            "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.253385+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/"
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-a32ffbf8a5e1a799e9f3",
-            "decision_id": "decision-a2401dc8aeaa77df9722",
-            "source_id": "lead-nowoczesnagospodarka-gov-pl-nabory-w-programie-feng-866b4b3d",
-            "version": 2,
-            "applied_at": "2026-10-01T09:07:57.262402+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://nowoczesnagospodarka.gov.pl/nabory-w-programie-feng/"
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-            "decision_id": "decision-e2d68f417850ff017197",
-            "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.253385+00:00",
-            "evidence": [
-              {
-                "reference": "source.geography",
-                "quote": "PL"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-            "decision_id": "decision-e2d68f417850ff017197",
-            "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.253385+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Serwisem zarządza Ministerstwo Funduszy i Polityki Regionalnej"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-            "decision_id": "decision-e2d68f417850ff017197",
-            "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.253385+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Fundusze Europejskie dla Nowoczesnej Gospodarki"
-              }
-            ]
-          }
-        ],
-        "benefit_summary": [
-          {
-            "candidate_id": "candidate-a32ffbf8a5e1a799e9f3",
-            "decision_id": "decision-a2401dc8aeaa77df9722",
-            "source_id": "lead-nowoczesnagospodarka-gov-pl-nabory-w-programie-feng-866b4b3d",
-            "version": 2,
-            "applied_at": "2026-10-01T09:07:57.262402+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Zobacz aktualne nabory w programie"
-              }
-            ]
-          }
-        ],
-        "lifecycle_status": [
-          {
-            "candidate_id": "candidate-a32ffbf8a5e1a799e9f3",
-            "decision_id": "decision-a2401dc8aeaa77df9722",
-            "source_id": "lead-nowoczesnagospodarka-gov-pl-nabory-w-programie-feng-866b4b3d",
-            "version": 2,
-            "applied_at": "2026-10-01T09:07:57.262402+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "W tej sekcji znajdziesz niezbędne informacje o aktualnych ogłoszeniach o naborach wniosków, harmonogramach i kryteriach wyboru projektów."
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-e2d68f417850ff017197",
-          "candidate_id": "candidate-b5c5fa5e359fcbb59937",
-          "classification_id": "bootstrap-classification-bd8d44284752542e3b00",
-          "event_id": "inventory-lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87-016b1818b02f",
-          "source_id": "lead-funduszeeuropejskie-gov-pl-nabory-wnioskow-19698c87",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "5f2886c3ff8752fb65a8cc805df9ad3dda3e9f5811af30842f828be4f499d70c",
-          "applied_at": "2026-10-01T09:07:57.253385+00:00"
-        },
-        {
-          "decision_id": "decision-a2401dc8aeaa77df9722",
-          "candidate_id": "candidate-a32ffbf8a5e1a799e9f3",
-          "classification_id": "bootstrap-classification-19d7672804dcf8c001a2",
-          "event_id": "inventory-lead-nowoczesnagospodarka-gov-pl-nabory-w-programie-feng-866b4b3d-cbe5846f303e",
-          "source_id": "lead-nowoczesnagospodarka-gov-pl-nabory-w-programie-feng-866b4b3d",
-          "action": "CREATE",
-          "decision": "UPDATE_CANONICAL",
-          "version": 2,
-          "candidate_sha256": "44f2793c934fcf978927048f2b1e1f003a85ae9dff7a8dd5bd5626be4f23a54c",
-          "applied_at": "2026-10-01T09:07:57.262402+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "OPEN",
-      "basis": "AUTHORITATIVE_PAGE",
-      "announced": false,
-      "base_status": "OPEN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-01T09:07:57.253385+00:00",
-      "last_changed_at": "2026-10-01T09:07:57.262402+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "fundusze-europejskie-dla-nowoczesnej-gospodarki-866b4b3d",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": "Fundusze Europejskie dla Nowoczesnej Gospodarki to program Ministerstwa Funduszy i Polityki Regionalnej. Publikuje on aktualne nabory wniosków, harmonogramy oraz kryteria wyboru projektów dla wnioskodawców w ramach programu Fundusze Europejskie dla Nowoczesnej Gospodarki. Status jest OPEN, a szczegóły korzyści, kryteriów i terminów nie zostały podane.",
-    "summary_pl_source_hash": "7632d7e8df75e5bd2195a48200d007d9",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -10864,8 +9610,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -10881,7 +9627,7 @@
     "opportunity_types": [
       "GRANT"
     ],
-    "status": "UPCOMING_CONFIRMED",
+    "status": "OPEN",
     "geography": {
       "scope": "POLAND",
       "eligible_countries": [
@@ -11184,7 +9930,7 @@
       "source_kind": "EVIDENCE"
     },
     "lifecycle": {
-      "status": "UPCOMING_CONFIRMED",
+      "status": "OPEN",
       "basis": "AUTHORITATIVE_ANNOUNCEMENT",
       "announced": true,
       "base_status": "UPCOMING",
@@ -11212,7 +9958,7 @@
     },
     "field_freshness": {
       "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
+      "recheck_cadence": "DAILY",
       "last_verified_at": null,
       "fields": {
         "application_deadline": {
@@ -11247,14 +9993,14 @@
       "worst_state": "UNKNOWN"
     },
     "summary_pl": null,
-    "summary_pl_source_hash": "273ebf9a546d4b750f7d2e0066a1d73d",
+    "summary_pl_source_hash": "156108594cbe00b41b64a002b5e5138f",
     "freshness": {
       "version": "freshness-v1",
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -11641,548 +10387,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-785ee92f4a58db281761",
-    "title": "Become a food startup",
-    "provider": {
-      "name": "EIT Food",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://www.eitfood.eu/community/startups",
-    "application_url": null,
-    "opportunity_types": [
-      "OTHER"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "UNKNOWN",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "OTHER",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://www.eitfood.eu/community/startups",
-        "authority": "PRIMARY",
-        "supports": [
-          "canonical_url",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-785ee92f4a58db281761",
-        "identity_key": "url:https://www.eitfood.eu/community/startups",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-01T09:07:57.237241+00:00",
-        "updated_at": "2026-10-01T09:07:57.237241+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://www.eitfood.eu/community/startups"
-        ],
-        "provider_titles": [
-          "eit food\u0000become a food startup"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://www.eitfood.eu/community/startups"
-      ],
-      "config_references": [],
-      "field_provenance": {
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-4ba3aa22572b667cd7e7",
-            "decision_id": "decision-d9131782b16c1e92d497",
-            "source_id": "lead-eitfood-eu-startups-a1e340ba",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.237241+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://www.eitfood.eu/community/startups"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-4ba3aa22572b667cd7e7",
-            "decision_id": "decision-d9131782b16c1e92d497",
-            "source_id": "lead-eitfood-eu-startups-a1e340ba",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.237241+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "© EIT Food, 2026 — EIT Food is supported by the EIT, a body of the European Union"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-4ba3aa22572b667cd7e7",
-            "decision_id": "decision-d9131782b16c1e92d497",
-            "source_id": "lead-eitfood-eu-startups-a1e340ba",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.237241+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Become a food startup Apply to participate in one of our funded flagship programmes"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-d9131782b16c1e92d497",
-          "candidate_id": "candidate-4ba3aa22572b667cd7e7",
-          "classification_id": "bootstrap-classification-5ff8249b3805029f9851",
-          "event_id": "inventory-lead-eitfood-eu-startups-a1e340ba-e7b215d027c4",
-          "source_id": "lead-eitfood-eu-startups-a1e340ba",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "9c7cb9367c0e8cf638ca160bcb3b7f06b8329af5494515d5474efee718f05e94",
-          "applied_at": "2026-10-01T09:07:57.237241+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-01T09:07:57.237241+00:00",
-      "last_changed_at": "2026-10-01T09:07:57.237241+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "become-a-food-startup-a1e340ba",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": "Program „Become a food startup” of EIT Food. Program jest skierowany do startupów spożywczych. Szczegóły dotyczące świadczeń, uprawnionych wnioskodawców oraz terminów nie zostały podane.",
-    "summary_pl_source_hash": "ea67da3c1204dfb81a059f0667f07a92",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-796372937cdf5dba55e8",
-    "title": "Supabase is for Startups",
-    "provider": {
-      "name": "UNKNOWN",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://supabase.com/solutions/startups",
-    "application_url": null,
-    "opportunity_types": [
-      "COMPUTE_CREDITS",
-      "MARKET_ACCESS",
-      "TRAINING"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "UNKNOWN",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "COMPUTE",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://supabase.com/solutions/startups",
-        "authority": "PRIMARY",
-        "supports": [
-          "benefit_types",
-          "canonical_url",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-796372937cdf5dba55e8",
-        "identity_key": "url:https://supabase.com/solutions/startups",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-22T16:55:21.041641+00:00",
-        "updated_at": "2026-10-22T16:55:21.041641+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://supabase.com/solutions/startups"
-        ],
-        "provider_titles": []
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://supabase.com/solutions/startups"
-      ],
-      "config_references": [],
-      "field_provenance": {
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-96444fe7fea1589bd7db",
-            "decision_id": "decision-58b1377d570e12f63916",
-            "source_id": "supabase_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.041641+00:00",
-            "evidence": [
-              {
-                "reference": "page.line",
-                "quote": "Scale compute and storage independently, including support for read replicas ."
-              },
-              {
-                "reference": "page.line",
-                "quote": "Events & Webinars"
-              },
-              {
-                "reference": "page.line",
-                "quote": "Keep your data secure with SOC 2, HIPAA, and GDPR compliance. Your customers' data is encrypted at rest and in transit, with built-in tools for monitoring and managing security threats."
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-96444fe7fea1589bd7db",
-            "decision_id": "decision-58b1377d570e12f63916",
-            "source_id": "supabase_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.041641+00:00",
-            "evidence": [
-              {
-                "reference": "page.url",
-                "quote": "https://supabase.com/solutions/startups"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-96444fe7fea1589bd7db",
-            "decision_id": "decision-58b1377d570e12f63916",
-            "source_id": "supabase_startups",
-            "version": 1,
-            "applied_at": "2026-10-22T16:55:21.041641+00:00",
-            "evidence": [
-              {
-                "reference": "page.title",
-                "quote": "Supabase is for Startups"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-58b1377d570e12f63916",
-          "candidate_id": "candidate-96444fe7fea1589bd7db",
-          "classification_id": "bootstrap-classification-2dabf0ba9b0fcf7c191e",
-          "event_id": "inventory-33519f7f2d20958722e1",
-          "source_id": "supabase_startups",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "29c406af344da004ed35b6ebb311b04c4c26bb9f15a6446c14c3b0bc699d1f3b",
-          "applied_at": "2026-10-22T16:55:21.041641+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-22T16:55:21.041641+00:00",
-      "last_changed_at": "2026-10-22T16:55:21.041641+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "supabase-is-for-startups-00838df9",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "127084ee80ac159b4e2547e5acf284d2",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -12634,8 +10840,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -13080,278 +11286,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-8a2c97e1dd49ea8f7e41",
-    "title": "III edycja Funduszy Norweskich i EOG",
-    "provider": {
-      "name": "Narodowe Centrum Badań i Rozwoju",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://www.gov.pl/web/ncbr/programy--miedzynarodowe",
-    "application_url": null,
-    "opportunity_types": [
-      "OTHER"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "UNKNOWN",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "OTHER",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://www.gov.pl/web/ncbr/programy--miedzynarodowe",
-        "authority": "PRIMARY",
-        "supports": [
-          "canonical_url",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-8a2c97e1dd49ea8f7e41",
-        "identity_key": "url:https://www.gov.pl/web/ncbr/programy--miedzynarodowe",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-01T09:07:57.257347+00:00",
-        "updated_at": "2026-10-01T09:07:57.257347+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://www.gov.pl/web/ncbr/programy--miedzynarodowe"
-        ],
-        "provider_titles": [
-          "narodowe centrum badań i rozwoju\u0000iii edycja funduszy norweskich i eog"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://www.gov.pl/web/ncbr/programy--miedzynarodowe"
-      ],
-      "config_references": [],
-      "field_provenance": {
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-1c03776727863624b4eb",
-            "decision_id": "decision-d6700c5d3747dd9afba1",
-            "source_id": "lead-gov-pl-programy-miedzynarodowe-037c4e7d",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.257347+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://www.gov.pl/web/ncbr/programy--miedzynarodowe"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-1c03776727863624b4eb",
-            "decision_id": "decision-d6700c5d3747dd9afba1",
-            "source_id": "lead-gov-pl-programy-miedzynarodowe-037c4e7d",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.257347+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.title",
-                "quote": "Narodowe Centrum Badań i Rozwoju"
-              },
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Narodowe Centrum Badań i Rozwoju"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-1c03776727863624b4eb",
-            "decision_id": "decision-d6700c5d3747dd9afba1",
-            "source_id": "lead-gov-pl-programy-miedzynarodowe-037c4e7d",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.257347+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "III edycja Funduszy Norweskich i EOG"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-d6700c5d3747dd9afba1",
-          "candidate_id": "candidate-1c03776727863624b4eb",
-          "classification_id": "bootstrap-classification-14d5cd6185300ac6f2f8",
-          "event_id": "inventory-lead-gov-pl-programy-miedzynarodowe-037c4e7d-40ef479d7fba",
-          "source_id": "lead-gov-pl-programy-miedzynarodowe-037c4e7d",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "8b830287932d4aacf8c0d59a39bb21b550986fb3dc98d7d44c4a244a055706a1",
-          "applied_at": "2026-10-01T09:07:57.257347+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-01T09:07:57.257347+00:00",
-      "last_changed_at": "2026-10-01T09:07:57.257347+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "iii-edycja-funduszy-norweskich-i-eog-037c4e7d",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "bf450f046f13ca7f2bfd22d659b1194e",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -14002,8 +11938,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -14070,8 +12006,8 @@
         "cybersecurity"
       ],
       "requirements_text": [
-        "Firma zarejestrowana w Polsce nie d?u?ej ni? 5 lat, mikro lub ma?a, z potwierdzon? sprzeda?? i traction.",
-        "Rozwi?zanie z obszaru software i cybersecurity."
+        "Firma zarejestrowana w Polsce nie dłużej niż 5 lat, mikro lub mała, z potwierdzoną sprzedażą i traction.",
+        "Rozwiązanie z obszaru Applied AI & Data-Driven Software albo Cybersecurity & Trust Infrastructure."
       ],
       "exclusions_text": []
     },
@@ -14520,8 +12456,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -15013,8 +12949,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -15455,8 +13391,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -15464,8 +13400,8 @@
     "opportunity_id": "opp-9e2f3f5117724337c86d",
     "title": "Ignite Next Scale-Up Program for Deep Tech Startups",
     "provider": {
-      "name": "UNKNOWN",
-      "provider_type": "UNKNOWN"
+      "name": "Ignite Next",
+      "provider_type": "ACCELERATOR"
     },
     "canonical_url": "https://ignitenext.com/",
     "application_url": null,
@@ -15553,7 +13489,8 @@
           "geography",
           "lifecycle_status",
           "sector",
-          "title"
+          "title",
+          "provider_name"
         ]
       }
     ],
@@ -15917,8 +13854,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -16454,8 +14391,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -16471,7 +14408,7 @@
     "opportunity_types": [
       "GRANT"
     ],
-    "status": "OPEN",
+    "status": "CLOSED",
     "geography": {
       "scope": "POLAND",
       "eligible_countries": [],
@@ -18108,7 +16045,7 @@
       "source_kind": "EVIDENCE"
     },
     "lifecycle": {
-      "status": "OPEN",
+      "status": "CLOSED",
       "basis": "AUTHORITATIVE_PAGE",
       "announced": false,
       "base_status": "OPEN",
@@ -18170,442 +16107,15 @@
       "worst_state": "UNKNOWN"
     },
     "summary_pl": null,
-    "summary_pl_source_hash": "e87b23ec41020655cfc1d280ecf15d6f",
+    "summary_pl_source_hash": "2c8c64f5d8375c2901b97aa86bf186f0",
     "freshness": {
       "version": "freshness-v1",
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-a4c81cb8eea44c39f3ec",
-    "title": "European Startup and Scaleup Hubs pilot HORIZON-EIE-2027-02-CONNECT-01",
-    "provider": {
-      "name": "Krajowy Punkt Kontaktowy Programów Badawczych UE Narodowe Centrum Badań i Rozwoju",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot",
-    "application_url": null,
-    "opportunity_types": [
-      "OTHER"
-    ],
-    "status": "OPEN",
-    "geography": {
-      "scope": "EU",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "OTHER",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [
-        "OPERATOR",
-        "OTHER"
-      ],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [
-        "Direct applicants are European Startup and Scaleup Hubs (ESSHs) and their pan-European alliances/consortia embedded in research, technology and higher education ecosystems - not ordinary startups.",
-        "Startups and scaleups are the INDIRECT beneficiaries the hubs enable; they do not apply to this call themselves."
-      ],
-      "exclusions_text": [
-        "An ordinary startup cannot submit a proposal to this call directly; it is reached through the hubs it belongs to."
-      ]
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": "2026-10-06",
-      "application_deadline_at": "2027-01-05",
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot",
-        "authority": "OFFICIAL_PUBLIC",
-        "supports": [
-          "application_deadline",
-          "application_open_at",
-          "canonical_url",
-          "lifecycle_status",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "VERIFICATION_ACT",
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00"
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-a4c81cb8eea44c39f3ec",
-        "identity_key": "url:https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot",
-        "version": 7,
-        "status": "OPEN",
-        "created_at": "2026-10-05T17:12:48.472036+00:00",
-        "updated_at": "2026-10-22T16:55:21.146807+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot"
-        ],
-        "provider_titles": [
-          "european commission\u0000european startup and scaleup hubs pilot",
-          "krajowy punkt kontaktowy programów badawczych ue narodowe centrum badań i rozwoju\u0000european startup and scaleup hubs pilot"
-        ]
-      },
-      "unknown_fields": [
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_url",
-        "benefit_summary",
-        "benefit_types",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "history_versions": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "evidence_urls": [
-        "https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot"
-      ],
-      "config_references": [
-        "source.geography"
-      ],
-      "field_provenance": {
-        "application_deadline": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r. i potrwa do 5 stycznia 2027 r."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-e4aefcc1828875bfd7e1",
-            "decision_id": "decision-fb0aee0c033c2f6ff19c",
-            "source_id": "essh_pilot_2027",
-            "version": 6,
-            "applied_at": "2026-10-22T16:55:20.856676+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r. i potrwa do 5 stycznia 2027 r."
-              }
-            ]
-          }
-        ],
-        "application_open_at": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r. i potrwa do 5 stycznia 2027 r."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-e4aefcc1828875bfd7e1",
-            "decision_id": "decision-fb0aee0c033c2f6ff19c",
-            "source_id": "essh_pilot_2027",
-            "version": 6,
-            "applied_at": "2026-10-22T16:55:20.856676+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r. i potrwa do 5 stycznia 2027 r."
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://www.kpk.gov.pl/powtorzenie-konkursu-european-startup-and-scaleup-hubs-pilot"
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "source.geography",
-                "quote": "EU"
-              }
-            ]
-          }
-        ],
-        "lifecycle_status": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "informujemy o ponownym uruchomieniu tego instrumentu pod nową sygnaturą HORIZON-EIE-2027-02-CONNECT-01. Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-5184c6522a64f246e04c",
-            "decision_id": "decision-4c0da855d2fee176e19c",
-            "source_id": "essh_pilot_2027",
-            "version": 5,
-            "applied_at": "2026-10-22T16:55:20.854156+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Nabór wniosków do nowego konkursu rozpocznie się 6 października 2026 r. i potrwa do 5 stycznia 2027 r."
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Komisja Europejska organizuje sesję informacyjną poświęconą temu konkursowi."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-e4aefcc1828875bfd7e1",
-            "decision_id": "decision-fb0aee0c033c2f6ff19c",
-            "source_id": "essh_pilot_2027",
-            "version": 6,
-            "applied_at": "2026-10-22T16:55:20.856676+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Krajowy Punkt Kontaktowy Programów Badawczych UE Narodowe Centrum Badań i Rozwoju"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-ade86ba6924876c3dd1c",
-            "decision_id": "decision-3a24c655ada7f1c28aa2",
-            "source_id": "essh_pilot_2027",
-            "version": 1,
-            "applied_at": "2026-10-05T17:12:48.472036+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "European Startup and Scaleup Hubs pilot"
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-5184c6522a64f246e04c",
-            "decision_id": "decision-4c0da855d2fee176e19c",
-            "source_id": "essh_pilot_2027",
-            "version": 5,
-            "applied_at": "2026-10-22T16:55:20.854156+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "European Startup and Scaleup Hubs pilot"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-3a24c655ada7f1c28aa2",
-          "candidate_id": "candidate-ade86ba6924876c3dd1c",
-          "classification_id": "bootstrap-classification-bfd1e67c329210715eee",
-          "event_id": "inventory-essh_pilot_2027-eb92fd97c2f0",
-          "source_id": "essh_pilot_2027",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "bf6b4cdd080888e50ce9faa3819f1b120186e9d53e123c342fdc020e61b21fd2",
-          "applied_at": "2026-10-05T17:12:48.472036+00:00"
-        },
-        {
-          "decision_id": "decision-4c0da855d2fee176e19c",
-          "candidate_id": "candidate-5184c6522a64f246e04c",
-          "classification_id": "bootstrap-classification-046610858339fe1e74c0",
-          "event_id": "inventory-essh_pilot_2027-467e0a987cdf",
-          "source_id": "essh_pilot_2027",
-          "action": "CREATE",
-          "decision": "UPDATE_CANONICAL",
-          "version": 5,
-          "candidate_sha256": "b41183a69c247fd59bc41e55fa8df8d93c2cac1ec528390e0df54fa22154dd97",
-          "applied_at": "2026-10-22T16:55:20.854156+00:00"
-        },
-        {
-          "decision_id": "decision-fb0aee0c033c2f6ff19c",
-          "candidate_id": "candidate-e4aefcc1828875bfd7e1",
-          "classification_id": "bootstrap-classification-97c3eb6fbf8b1a98b0a0",
-          "event_id": "inventory-essh_pilot_2027-1e1afb4d230f",
-          "source_id": "essh_pilot_2027",
-          "action": "CREATE",
-          "decision": "UPDATE_CANONICAL",
-          "version": 6,
-          "candidate_sha256": "c8ec3b6992ea5d6c6f72ab620a83f2a21f7add46883ff5ebeca0ade6e3c627a7",
-          "applied_at": "2026-10-22T16:55:20.856676+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "OPEN",
-      "basis": "AUTHORITATIVE_PAGE",
-      "announced": false,
-      "base_status": "OPEN",
-      "opens_at": "2026-10-06",
-      "opens_at_precision": "DATE",
-      "closes_at": "2027-01-05",
-      "closes_at_precision": "DATE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-05T17:12:48.472036+00:00",
-      "last_changed_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
-      "opens_at": "2026-10-06",
-      "closes_at": "2027-01-05"
-    },
-    "slug": "european-startup-and-scaleup-hubs-pilot-horizon-eie-2027-02-20283dc8",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
-      "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
-      "fields": {
-        "application_deadline": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "AGING",
-          "rule": "age>72h",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "AGING": 5
-      },
-      "worst_state": "AGING"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "9a20c17f34ba93104ae51f704f1df084",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "STALE",
-      "rule": "open call unchecked for >7d",
-      "age_days": 10,
-      "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": true
     }
   },
   {
@@ -19355,46 +16865,46 @@
       "last_verified_at": "2026-10-22T16:55:21.146807+00:00",
       "fields": {
         "application_deadline": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "application_open_at": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "lifecycle_status": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "benefit_amount": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         },
         "applicant_eligibility": {
-          "state": "AGING",
-          "rule": "age>72h",
+          "state": "STALE",
+          "rule": "age>336h",
           "retrieval_failed": false
         }
       },
       "counts": {
-        "AGING": 5
+        "STALE": 5
       },
-      "worst_state": "AGING"
+      "worst_state": "STALE"
     },
     "summary_pl": null,
     "summary_pl_source_hash": "321eca7cdfb82d18940b301ea660f492",
     "freshness": {
       "version": "freshness-v1",
-      "state": "AGING",
-      "rule": "age>3d",
-      "age_days": 10,
+      "state": "STALE",
+      "rule": "age>14d",
+      "age_days": 58,
       "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "warning": true
     }
   },
   {
@@ -19833,8 +17343,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -20303,272 +17813,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-ad62cae38f4d41f89d8f",
-    "title": "1 0 obj",
-    "provider": {
-      "name": "UNKNOWN",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://www.lzp.gov.lv/lv/media/15217/download?attachment=",
-    "application_url": null,
-    "opportunity_types": [
-      "INVESTOR_ACCESS"
-    ],
-    "status": "UNKNOWN",
-    "geography": {
-      "scope": "UNKNOWN",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "INVESTOR_ACCESS",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": null
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://www.lzp.gov.lv/lv/media/15217/download?attachment=",
-        "authority": "OFFICIAL_PUBLIC",
-        "supports": [
-          "benefit_types",
-          "canonical_url",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-ad62cae38f4d41f89d8f",
-        "identity_key": "url:https://www.lzp.gov.lv/lv/media/15217/download?attachment=",
-        "version": 1,
-        "status": "UNKNOWN",
-        "created_at": "2026-10-26T19:35:26.982179+00:00",
-        "updated_at": "2026-10-26T19:35:26.982179+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://www.lzp.gov.lv/lv/media/15217/download?attachment="
-        ],
-        "provider_titles": []
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "benefit_summary",
-        "company_stage",
-        "eligibility",
-        "funding_stage",
-        "geography",
-        "legal_forms",
-        "lifecycle_status",
-        "provider_name",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://www.lzp.gov.lv/lv/media/15217/download?attachment="
-      ],
-      "config_references": [],
-      "field_provenance": {
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-567fd82b0134fd3e1c60",
-            "decision_id": "decision-1c4e614cc7704d32d9da",
-            "source_id": "essh_pilot_2027_ncp_corr",
-            "version": 1,
-            "applied_at": "2026-10-26T19:35:26.982179+00:00",
-            "evidence": [
-              {
-                "reference": "page.line",
-                "quote": "(��: \u0002�\u0000���\u0000��׹k�\u0012o�Exo��y��\u0000��kܵ�� 7��� �$Ҍ��=�?�'\u0019�u�t\u0001 Ҥ\u0010��p�2k����ܼ�)\u0018��\u0005'\u0003һ\u0012\u0001�3�R�\u0007 �M��-���VS�����4���ME\u0004���k:*}�Hd*Ү>t\u0018=?Z �\u001bP��\u0011�y.\u001b#�\u0006�o\u0013H���b� *�\u0000�\"���Iģ��PRV=\u000e�� B�+�w� ��`��f�M6�m-٭����؟_c]\u0014 %���a�#�˟�@\u001b4Vck�b���>�\u001b�*��)�@D\u0010�!�\u0005\u0000n�"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-567fd82b0134fd3e1c60",
-            "decision_id": "decision-1c4e614cc7704d32d9da",
-            "source_id": "essh_pilot_2027_ncp_corr",
-            "version": 1,
-            "applied_at": "2026-10-26T19:35:26.982179+00:00",
-            "evidence": [
-              {
-                "reference": "page.url",
-                "quote": "https://www.lzp.gov.lv/lv/media/15217/download?attachment"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-567fd82b0134fd3e1c60",
-            "decision_id": "decision-1c4e614cc7704d32d9da",
-            "source_id": "essh_pilot_2027_ncp_corr",
-            "version": 1,
-            "applied_at": "2026-10-26T19:35:26.982179+00:00",
-            "evidence": [
-              {
-                "reference": "page.title",
-                "quote": "1 0 obj"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-1c4e614cc7704d32d9da",
-          "candidate_id": "candidate-567fd82b0134fd3e1c60",
-          "classification_id": "bootstrap-classification-a6891feae57f1428a64f",
-          "event_id": "inventory-07e7839154081e38e626",
-          "source_id": "essh_pilot_2027_ncp_corr",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "92ab5aa7ffc514226a10aaba11db0451928d9a202b8f684aca957cbdac35d91c",
-          "applied_at": "2026-10-26T19:35:26.982179+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "UNKNOWN",
-      "basis": "NONE",
-      "announced": false,
-      "base_status": "UNKNOWN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-26T19:35:26.982179+00:00",
-      "last_changed_at": "2026-10-26T19:35:26.982179+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "1-0-obj-91e5937b",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "MONTHLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": null,
-    "summary_pl_source_hash": "3e04415b2c263f5e7b5e217214edf119",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -21047,8 +18293,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -21488,8 +18734,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -21965,8 +19211,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -22462,436 +19708,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-c0ccf0b5ef591866e458",
-    "title": "Twilio Startups",
-    "provider": {
-      "name": "Twilio",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://www.twilio.com/en-us/solutions/startups",
-    "application_url": null,
-    "opportunity_types": [
-      "MENTORING",
-      "SAAS_CREDITS",
-      "TRAINING"
-    ],
-    "status": "ROLLING",
-    "geography": {
-      "scope": "GLOBAL",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "SAAS_CREDITS",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": "Startups receive a free Twilio account with a small trial credit, free developer/educational resources, and Twilio's expertise and support to build and scale communications solutions on the platform."
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [
-        "STARTUP"
-      ],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [
-        "Sign up for an account",
-        "Get a free account with trial credits to start building solutions with Twilio.",
-        "free educational resources for early stage companies"
-      ],
-      "exclusions_text": [
-        "We do not offer additional credits to startups at this time."
-      ]
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://www.twilio.com/en-us/solutions/startups",
-        "authority": "PRIMARY",
-        "supports": [
-          "benefit_summary",
-          "benefit_types",
-          "canonical_url",
-          "eligibility",
-          "lifecycle_status",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "MEDIUM",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-c0ccf0b5ef591866e458",
-        "identity_key": "url:https://www.twilio.com/en-us/solutions/startups",
-        "version": 2,
-        "status": "ROLLING",
-        "created_at": "2026-09-30T12:41:39.479667+00:00",
-        "updated_at": "2026-10-02T20:14:53.087874+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://www.twilio.com/en-us/solutions/startups"
-        ],
-        "provider_titles": [
-          "twilio\u0000twilio startups"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "history_versions": [
-        1,
-        2
-      ],
-      "evidence_urls": [
-        "https://www.twilio.com/en-us/solutions/startups"
-      ],
-      "config_references": [
-        "source.categories",
-        "source.geography",
-        "source.name"
-      ],
-      "field_provenance": {
-        "benefit_summary": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Create amazing customer experiences on Twilio with our free resources and expertise for early stage companies."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-85a2cb24586e4c7164ff",
-            "decision_id": "decision-4f8bd76fb55dff22881f",
-            "source_id": "twilio_startups",
-            "version": 2,
-            "applied_at": "2026-10-02T20:14:53.087874+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Get a free account with trial credits to start building solutions with Twilio."
-              },
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Learn with Twilio—Dig into free resources"
-              }
-            ]
-          }
-        ],
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Get a free account with trial credits to start building solutions with Twilio."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-85a2cb24586e4c7164ff",
-            "decision_id": "decision-4f8bd76fb55dff22881f",
-            "source_id": "twilio_startups",
-            "version": 2,
-            "applied_at": "2026-10-02T20:14:53.087874+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[4]",
-                "quote": "free educational resources for early stage companies"
-              },
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "expertise for early stage companies"
-              },
-              {
-                "reference": "source.categories",
-                "quote": "SAAS_CREDITS"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://www.twilio.com/en-us/solutions/startups"
-              }
-            ]
-          }
-        ],
-        "eligibility": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Create amazing customer experiences on Twilio with our free resources and expertise for early stage companies."
-              },
-              {
-                "reference": "snapshot.current.window[4]",
-                "quote": "We do not offer additional credits to startups at this time."
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate-85a2cb24586e4c7164ff",
-            "decision_id": "decision-4f8bd76fb55dff22881f",
-            "source_id": "twilio_startups",
-            "version": 2,
-            "applied_at": "2026-10-02T20:14:53.087874+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Create amazing customer experiences on Twilio with our free resources and expertise for early stage companies."
-              },
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "1. Sign up for an account"
-              },
-              {
-                "reference": "snapshot.current.window[4]",
-                "quote": "We do not offer additional credits to startups at this time."
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "source.geography",
-                "quote": "GLOBAL"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "source.name",
-                "quote": "Twilio for Startups"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-            "decision_id": "decision-3be92d1c95fcf2ed9658",
-            "source_id": "twilio_startups",
-            "version": 1,
-            "applied_at": "2026-09-30T12:41:39.479667+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Twilio Startups Grow with Twilio."
-              }
-            ]
-          }
-        ],
-        "lifecycle_status": [
-          {
-            "candidate_id": "candidate-85a2cb24586e4c7164ff",
-            "decision_id": "decision-4f8bd76fb55dff22881f",
-            "source_id": "twilio_startups",
-            "version": 2,
-            "applied_at": "2026-10-02T20:14:53.087874+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[2]",
-                "quote": "Get a free account with trial credits to start building solutions with Twilio."
-              },
-              {
-                "reference": "snapshot.current.window[1]",
-                "quote": "Sign up for a free trial—no credit card required."
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-3be92d1c95fcf2ed9658",
-          "candidate_id": "candidate-b62f6a83b79ff4a431a3",
-          "classification_id": "bootstrap-classification-2efe13ea408d1b5ec15f",
-          "event_id": "inventory-twilio_startups-fd2ce7d09488",
-          "source_id": "twilio_startups",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "0cdc53b287267e0445b671347c1b80c13b028cb3c55d32d1d7df25a2e11155c4",
-          "applied_at": "2026-09-30T12:41:39.479667+00:00"
-        },
-        {
-          "decision_id": "decision-4f8bd76fb55dff22881f",
-          "candidate_id": "candidate-85a2cb24586e4c7164ff",
-          "classification_id": "bootstrap-classification-4185eb0c6c8fde0aabec",
-          "event_id": "inventory-twilio_startups-9c1a154a43fe",
-          "source_id": "twilio_startups",
-          "action": "CREATE",
-          "decision": "UPDATE_CANONICAL",
-          "version": 2,
-          "candidate_sha256": "2b38c1ab49b52a4ce0e0f2ec1a7ae771afb35e77130726f4ed47f422c5c9bfda",
-          "applied_at": "2026-10-02T20:14:53.087874+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "ROLLING",
-      "basis": "AUTHORITATIVE_PAGE",
-      "announced": false,
-      "base_status": "ROLLING",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-09-30T12:41:39.479667+00:00",
-      "last_changed_at": "2026-10-02T20:14:53.087874+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "twilio-startups-c5d15c95",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": "Twilio Startups to program dla startupów, w którym rejestracja konta daje bezpłatne konto Twilio z niewielkimi kredytami próbnymi na start budowy rozwiązań. Uczestnicy korzystają także z bezpłatnych materiałów deweloperskich i edukacyjnych oraz z ekspertyzy i wsparcia Twilio przy budowaniu i skalowaniu rozwiązań komunikacyjnych na platformie. Program nie obejmuje obecnie dodatkowych kredytów dla startupów.",
-    "summary_pl_source_hash": "7ca57c9a5dcb5389cae1dc5a13b72ad0",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -23268,8 +20086,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -23661,8 +20479,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -24271,8 +21089,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -24657,8 +21475,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -25056,364 +21874,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
-      "warning": false
-    }
-  },
-  {
-    "opportunity_id": "opp-cf2ef786e5a533c2dd52",
-    "title": "Technology Transfer Offices & Entrepreneurship Support Call",
-    "provider": {
-      "name": "EIT Health",
-      "provider_type": "UNKNOWN"
-    },
-    "canonical_url": "https://eithealth.eu/get-involved/new-call-opportunities",
-    "application_url": null,
-    "opportunity_types": [
-      "GRANT"
-    ],
-    "status": "OPEN",
-    "geography": {
-      "scope": "EUROPE",
-      "eligible_countries": [],
-      "excluded_countries": [],
-      "target_markets": []
-    },
-    "benefits": [
-      {
-        "benefit_type": "CASH_GRANT",
-        "amount_min": null,
-        "amount_max": null,
-        "currency": null,
-        "description": "Funding to partner with EIT Health as a technology transfer office or entrepreneurship support organisation to accelerate research commercialisation."
-      }
-    ],
-    "eligibility": {
-      "applicant_types": [
-        "OTHER"
-      ],
-      "end_beneficiary_types": [],
-      "legal_forms": [],
-      "company_stages": [],
-      "funding_stages": [],
-      "company_age_min_months": null,
-      "company_age_max_months": null,
-      "external_funding_required": "UNKNOWN",
-      "mvp_required": "UNKNOWN",
-      "revenue_required": "UNKNOWN",
-      "for_profit_required": "UNKNOWN",
-      "sectors": [],
-      "requirements_text": [
-        "Partner with EIT Health to accelerate research commercialisation"
-      ],
-      "exclusions_text": []
-    },
-    "economics": {
-      "application_fee": "UNKNOWN",
-      "equity_required": "UNKNOWN",
-      "own_contribution_required": "UNKNOWN"
-    },
-    "dates": {
-      "announced_at": null,
-      "application_open_at": null,
-      "application_deadline_at": null,
-      "programme_start_at": null,
-      "programme_end_at": null
-    },
-    "evidence": [
-      {
-        "url": "https://eithealth.eu/get-involved/new-call-opportunities",
-        "authority": "PRIMARY",
-        "supports": [
-          "application_deadline",
-          "benefit_summary",
-          "canonical_url",
-          "eligibility",
-          "geography",
-          "lifecycle_status",
-          "provider_name",
-          "title"
-        ]
-      }
-    ],
-    "verification": {
-      "status": "PARTIALLY_VERIFIED",
-      "confidence": "HIGH",
-      "basis": "EVIDENCE_COVERAGE",
-      "last_checked_at": null,
-      "last_verified_at": null
-    },
-    "projection": {
-      "projector_version": "opportunity-projector-v0.2",
-      "canonical": {
-        "canonical_id": "opp-cf2ef786e5a533c2dd52",
-        "identity_key": "url:https://eithealth.eu/get-involved/new-call-opportunities",
-        "version": 1,
-        "status": "OPEN",
-        "created_at": "2026-10-01T09:07:57.245877+00:00",
-        "updated_at": "2026-10-01T09:07:57.245877+00:00",
-        "closed_at": null,
-        "promoter_version": "canonical-promoter-v0.1"
-      },
-      "aliases": {
-        "urls": [
-          "https://eithealth.eu/get-involved/new-call-opportunities"
-        ],
-        "provider_titles": [
-          "eit health\u0000technology transfer offices & entrepreneurship support call"
-        ]
-      },
-      "unknown_fields": [
-        "application_deadline",
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "canonical_unknown_fields": [
-        "application_open_at",
-        "application_url",
-        "company_stage",
-        "funding_stage",
-        "legal_forms",
-        "sector"
-      ],
-      "history_versions": [
-        1
-      ],
-      "evidence_urls": [
-        "https://eithealth.eu/get-involved/new-call-opportunities"
-      ],
-      "config_references": [
-        "source.categories"
-      ],
-      "field_provenance": {
-        "application_deadline": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Deadline: 02 Nov"
-              }
-            ]
-          }
-        ],
-        "benefit_summary": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Partner with EIT Health to accelerate research commercialisation"
-              }
-            ]
-          }
-        ],
-        "benefit_types": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "source.categories",
-                "quote": "GRANT"
-              }
-            ]
-          }
-        ],
-        "canonical_url": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "source.final_url",
-                "quote": "https://eithealth.eu/get-involved/new-call-opportunities/"
-              }
-            ]
-          }
-        ],
-        "eligibility": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Partner with EIT Health to accelerate research commercialisation"
-              }
-            ]
-          }
-        ],
-        "geography": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "support progress across Europe’s healthcare ecosystem"
-              }
-            ]
-          }
-        ],
-        "lifecycle_status": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Technology Transfer Offices & Entrepreneurship Support Call Open for applications"
-              }
-            ]
-          }
-        ],
-        "provider_name": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Partner with EIT Health to accelerate research commercialisation"
-              }
-            ]
-          }
-        ],
-        "title": [
-          {
-            "candidate_id": "candidate-812ca7a2247f1b8e9927",
-            "decision_id": "decision-c70c2888a38ef43559d8",
-            "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-            "version": 1,
-            "applied_at": "2026-10-01T09:07:57.245877+00:00",
-            "evidence": [
-              {
-                "reference": "snapshot.current.window[0]",
-                "quote": "Technology Transfer Offices & Entrepreneurship Support Call"
-              }
-            ]
-          }
-        ]
-      },
-      "provenance": [
-        {
-          "decision_id": "decision-c70c2888a38ef43559d8",
-          "candidate_id": "candidate-812ca7a2247f1b8e9927",
-          "classification_id": "bootstrap-classification-17b96cd70b6336282612",
-          "event_id": "inventory-lead-eithealth-eu-new-call-opportunities-c5f94a3c-c82c3e59c5d9",
-          "source_id": "lead-eithealth-eu-new-call-opportunities-c5f94a3c",
-          "action": "CREATE",
-          "decision": "CREATE_CANONICAL",
-          "version": 1,
-          "candidate_sha256": "62f84f80585b297a5cc1879aa1938c1feadf5456577936d9ae780b4d719414fd",
-          "applied_at": "2026-10-01T09:07:57.245877+00:00"
-        }
-      ],
-      "source_kind": "EVIDENCE"
-    },
-    "lifecycle": {
-      "status": "OPEN",
-      "basis": "AUTHORITATIVE_PAGE",
-      "announced": false,
-      "base_status": "OPEN",
-      "opens_at": null,
-      "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
-      "content_kind": "OPPORTUNITY",
-      "is_signal": false,
-      "in_opportunity_feed": true,
-      "lifecycle_engine": "lifecycle-v2.3"
-    },
-    "timestamps": {
-      "discovered_at": "2026-10-01T09:07:57.245877+00:00",
-      "last_changed_at": "2026-10-01T09:07:57.245877+00:00",
-      "last_checked_at": null,
-      "last_verified_at": null,
-      "opens_at": null,
-      "closes_at": null
-    },
-    "slug": "technology-transfer-offices-entrepreneurship-support-call-c5f94a3c",
-    "enrichment": {
-      "version": "public-product-v2-enrichment-1.0"
-    },
-    "field_freshness": {
-      "version": "field-freshness-v2.3",
-      "recheck_cadence": "WEEKLY",
-      "last_verified_at": null,
-      "fields": {
-        "application_deadline": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "application_open_at": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "lifecycle_status": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "benefit_amount": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        },
-        "applicant_eligibility": {
-          "state": "UNKNOWN",
-          "rule": "no last_verified_at for this field",
-          "retrieval_failed": false
-        }
-      },
-      "counts": {
-        "UNKNOWN": 5
-      },
-      "worst_state": "UNKNOWN"
-    },
-    "summary_pl": "Program oferuje finansowanie podmiotom, które podejmą współpracę z EIT Health jako biuro transferu technologii lub organizacja wspierająca przedsiębiorczość. Celem wsparcia jest przyspieszenie komercjalizacji badań naukowych, a warunkiem udziału jest współpraca z EIT Health na rzecz komercjalizacji wyników badań.",
-    "summary_pl_source_hash": "fa5e338fa8bb58ef905a4b98f28df34c",
-    "freshness": {
-      "version": "freshness-v1",
-      "state": "FRESH",
-      "rule": "age<=3d",
-      "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -26023,8 +22485,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -26438,8 +22900,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -26852,8 +23314,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -27711,8 +24173,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -28202,8 +24664,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   },
@@ -28703,9 +25165,9 @@
       "version": "freshness-v1",
       "state": "STALE",
       "rule": "age>14d",
-      "age_days": 27,
+      "age_days": 75,
       "last_checked_at": "2026-10-05T16:06:18.033770+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": true
     }
   },
@@ -29192,8 +25654,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-11-01T18:36:13.723514+00:00",
-      "as_of": "2026-11-01T18:36:13.856496+00:00",
+      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
+      "as_of": "2026-12-19T19:59:46.118599+00:00",
       "warning": false
     }
   }
