@@ -1,11 +1,11 @@
 {
-  "digest": "344d3850b62bc236a81187db3e0c22d20c8dd462242a3620e5f181cc86c4058d",
-  "generated_at": "2026-12-19T19:59:45.967326+00:00",
-  "item_count": 49,
+  "digest": "6764fa8b608127de42d8ddc5a4c84af1321e8c78c98bcdd847171f1646dfcbbe",
+  "generated_at": "2026-12-20T14:29:25.099227+00:00",
+  "item_count": 52,
   "status_counts": {
-    "CLOSED": 14,
+    "CLOSED": 15,
     "ROLLING": 17,
-    "OPEN": 16,
+    "OPEN": 18,
     "UPCOMING_CONFIRMED": 1,
     "UNKNOWN": 1
   },

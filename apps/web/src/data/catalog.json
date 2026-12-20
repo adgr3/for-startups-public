@@ -366,8 +366,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -920,7 +920,7 @@
       "rule": "age>14d",
       "age_days": 58,
       "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": true
     }
   },
@@ -1285,8 +1285,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -1625,8 +1625,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -1685,7 +1685,7 @@
     "dates": {
       "announced_at": null,
       "application_open_at": null,
-      "application_deadline_at": null,
+      "application_deadline_at": "2027-02-15",
       "programme_start_at": null,
       "programme_end_at": null
     },
@@ -1916,8 +1916,8 @@
       "base_status": "OPEN",
       "opens_at": null,
       "opens_at_precision": "NONE",
-      "closes_at": null,
-      "closes_at_precision": "NONE",
+      "closes_at": "2027-02-15",
+      "closes_at_precision": "DATE",
       "content_kind": "OPPORTUNITY",
       "is_signal": false,
       "in_opportunity_feed": true,
@@ -1929,7 +1929,7 @@
       "last_checked_at": null,
       "last_verified_at": null,
       "opens_at": null,
-      "closes_at": null
+      "closes_at": "2027-02-15"
     },
     "slug": "y-combinator-ca58bf77",
     "enrichment": {
@@ -1978,8 +1978,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -2396,8 +2396,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -2883,8 +2883,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -2914,7 +2914,7 @@
         "amount_min": null,
         "amount_max": null,
         "currency": null,
-        "description": "Early-stage startups get the Intercom Helpdesk and Fin AI Agent at 93% off in year one, 50% off in year two and 25% off in year three, with a free first year of Fin AI Agent including 300 Fin outcomes and 15 sales qualifications per month."
+        "description": "Early-stage startups get the Intercom Helpdesk and Fin AI Agent at 93% off in year one, 50% off in year two and 25% off in year three, with a free first year of Fin AI Agent including 300 Fin AI Agent outcomes and 100 Fin Voice outcomes per month."
       }
     ],
     "eligibility": {
@@ -3315,8 +3315,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -3660,8 +3660,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -4411,7 +4411,7 @@
       "rule": "age>14d",
       "age_days": 58,
       "last_checked_at": "2026-10-22T16:59:31.674729+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": true
     }
   },
@@ -5036,8 +5036,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -5404,8 +5404,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -6242,8 +6242,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -6778,8 +6778,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -7390,8 +7390,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -7897,8 +7897,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -8663,8 +8663,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -8684,7 +8684,7 @@
       "MARKET_ACCESS",
       "MENTORING"
     ],
-    "status": "OPEN",
+    "status": "CLOSED",
     "geography": {
       "scope": "POLAND",
       "eligible_countries": [],
@@ -8975,7 +8975,7 @@
       "source_kind": "EVIDENCE"
     },
     "lifecycle": {
-      "status": "OPEN",
+      "status": "CLOSED",
       "basis": "AUTHORITATIVE_PAGE",
       "announced": false,
       "base_status": "OPEN",
@@ -9043,8 +9043,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -9610,8 +9610,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -9999,8 +9999,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -10387,8 +10387,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -10840,8 +10840,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -11286,8 +11286,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -11938,8 +11938,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -12456,8 +12456,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -12949,8 +12949,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -13391,8 +13391,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -13854,8 +13854,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -14391,8 +14391,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -16113,8 +16113,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -16903,7 +16903,7 @@
       "rule": "age>14d",
       "age_days": 58,
       "last_checked_at": "2026-10-22T16:55:21.146807+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": true
     }
   },
@@ -17343,8 +17343,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -17813,8 +17813,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -18293,8 +18293,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -18734,8 +18734,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -19211,8 +19211,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -19708,8 +19708,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -20086,8 +20086,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -20479,8 +20479,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -21089,8 +21089,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -21475,8 +21475,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -21874,8 +21874,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -22485,8 +22485,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -22900,8 +22900,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -23314,8 +23314,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -24173,8 +24173,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -24664,8 +24664,8 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   },
@@ -25167,7 +25167,7 @@
       "rule": "age>14d",
       "age_days": 75,
       "last_checked_at": "2026-10-05T16:06:18.033770+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": true
     }
   },
@@ -25654,8 +25654,565 @@
       "state": "FRESH",
       "rule": "age<=3d",
       "age_days": 0,
-      "last_checked_at": "2026-12-19T19:59:45.967326+00:00",
-      "as_of": "2026-12-19T19:59:46.118599+00:00",
+      "last_checked_at": "2026-12-20T14:29:25.099227+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
+      "warning": false
+    }
+  },
+  {
+    "opportunity_id": "opp-faa396ad45be894b461b",
+    "title": "EIC Pathfinder Open 2027",
+    "provider": {
+      "name": "European Innovation Council",
+      "provider_type": "PUBLIC_INSTITUTION"
+    },
+    "canonical_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-open-0_en",
+    "application_url": null,
+    "opportunity_types": [
+      "GRANT",
+      "MENTORING",
+      "TRAINING"
+    ],
+    "status": "OPEN",
+    "geography": {
+      "scope": "EU",
+      "eligible_countries": [],
+      "excluded_countries": [],
+      "target_markets": []
+    },
+    "benefits": [
+      {
+        "benefit_type": "CASH_GRANT",
+        "amount_min": null,
+        "amount_max": 4000000.0,
+        "currency": "EUR",
+        "description": "Grants of up to EUR 4 million, booster grants of up to EUR 50 000, plus coaching, mentoring and networking. The overall budget for the EIC Pathfinder Open in 2027 is EUR 166 million. Stage 1 deadline: 25 February 2027; stage 2: 16 September 2027."
+      }
+    ],
+    "eligibility": {
+      "applicant_types": [
+        "SME",
+        "STARTUP",
+        "COMPANY",
+        "OTHER"
+      ],
+      "end_beneficiary_types": [],
+      "legal_forms": [
+        "ANY_BUSINESS"
+      ],
+      "company_stages": [],
+      "funding_stages": [],
+      "company_age_min_months": null,
+      "company_age_max_months": null,
+      "external_funding_required": "UNKNOWN",
+      "mvp_required": "UNKNOWN",
+      "revenue_required": "UNKNOWN",
+      "for_profit_required": "UNKNOWN",
+      "sectors": [
+        "Deep-tech"
+      ],
+      "requirements_text": [
+        "Consortia of at least three different independent legal entities from different countries.",
+        "At least one legal entity established in a Member State.",
+        "High-risk/high-gain research approach with concrete and plausible objectives."
+      ],
+      "exclusions_text": []
+    },
+    "economics": {
+      "application_fee": "UNKNOWN",
+      "equity_required": "NO",
+      "own_contribution_required": "UNKNOWN"
+    },
+    "dates": {
+      "announced_at": null,
+      "application_open_at": null,
+      "application_deadline_at": "2027-02-25|2027-09-16",
+      "programme_start_at": null,
+      "programme_end_at": null
+    },
+    "evidence": [
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-open-0_en",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary",
+          "benefit_types",
+          "canonical_url",
+          "eligibility",
+          "geography",
+          "lifecycle_status",
+          "provider_name",
+          "sector",
+          "title"
+        ]
+      },
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary",
+          "benefit_types",
+          "canonical_url",
+          "eligibility",
+          "geography",
+          "lifecycle_status",
+          "provider_name",
+          "sector",
+          "title"
+        ]
+      },
+      {
+        "url": "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary"
+        ]
+      }
+    ],
+    "verification": {
+      "status": "PARTIALLY_VERIFIED",
+      "confidence": "HIGH",
+      "basis": "EVIDENCE_COVERAGE",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null
+    },
+    "projection": {
+      "projector_version": "opportunity-projector-v0.2",
+      "canonical": {
+        "canonical_id": "opp-faa396ad45be894b461b",
+        "identity_key": "url:https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-open-0_en",
+        "version": 1,
+        "status": "OPEN",
+        "created_at": "2026-12-19T23:49:43+00:00",
+        "updated_at": "2026-12-19T23:49:43+00:00",
+        "closed_at": null,
+        "promoter_version": "canonical-promoter-v0.1"
+      },
+      "aliases": {
+        "urls": [
+          "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-open-0_en"
+        ],
+        "provider_titles": [
+          "european innovation council\u0000eic pathfinder open 2027"
+        ]
+      },
+      "unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "canonical_unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "history_versions": [
+        1
+      ],
+      "evidence_urls": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-open-0_en"
+      ],
+      "config_references": [],
+      "field_provenance": {},
+      "provenance": [],
+      "source_kind": "EVIDENCE"
+    },
+    "lifecycle": {
+      "status": "OPEN",
+      "basis": "AUTHORITATIVE_PAGE",
+      "announced": false,
+      "base_status": "OPEN",
+      "opens_at": null,
+      "opens_at_precision": "NONE",
+      "closes_at": "2027-02-25",
+      "closes_at_precision": "DATE",
+      "content_kind": "OPPORTUNITY",
+      "is_signal": false,
+      "in_opportunity_feed": true,
+      "lifecycle_engine": "lifecycle-v2.3"
+    },
+    "timestamps": {
+      "discovered_at": "2026-12-19T23:49:43+00:00",
+      "last_changed_at": "2026-12-19T23:49:43+00:00",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null,
+      "opens_at": null,
+      "closes_at": "2027-02-25"
+    },
+    "slug": "eic-pathfinder-open-2027-935363fa",
+    "enrichment": {
+      "version": "public-product-v2-enrichment-1.0"
+    },
+    "summary_pl": null,
+    "freshness": {
+      "version": "freshness-v1",
+      "state": "FRESH",
+      "rule": "age<=3d",
+      "age_days": 0,
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
+      "warning": false
+    }
+  },
+  {
+    "opportunity_id": "opp-f936c83ddadb99ce06e5",
+    "title": "EIC Pathfinder Challenges 2027",
+    "provider": {
+      "name": "European Innovation Council",
+      "provider_type": "PUBLIC_INSTITUTION"
+    },
+    "canonical_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-challenges-2027_en",
+    "application_url": null,
+    "opportunity_types": [
+      "GRANT",
+      "MENTORING",
+      "TRAINING"
+    ],
+    "status": "OPEN",
+    "geography": {
+      "scope": "EU",
+      "eligible_countries": [],
+      "excluded_countries": [],
+      "target_markets": []
+    },
+    "benefits": [
+      {
+        "benefit_type": "CASH_GRANT",
+        "amount_min": null,
+        "amount_max": 4000000.0,
+        "currency": "EUR",
+        "description": "Grants of up to EUR 4 million, booster grants of up to EUR 50 000, plus coaching, mentoring and networking. The total indicative budget for the 2027 Challenges call is EUR 82 million, allocated in approximately equal shares across the Challenges."
+      }
+    ],
+    "eligibility": {
+      "applicant_types": [
+        "SME",
+        "STARTUP",
+        "COMPANY",
+        "OTHER"
+      ],
+      "end_beneficiary_types": [],
+      "legal_forms": [
+        "ANY_BUSINESS"
+      ],
+      "company_stages": [],
+      "funding_stages": [],
+      "company_age_min_months": null,
+      "company_age_max_months": null,
+      "external_funding_required": "UNKNOWN",
+      "mvp_required": "UNKNOWN",
+      "revenue_required": "UNKNOWN",
+      "for_profit_required": "UNKNOWN",
+      "sectors": [
+        "Deep-tech"
+      ],
+      "requirements_text": [
+        "Consortia of at least three different independent legal entities from different countries.",
+        "At least one legal entity established in a Member State.",
+        "Single applicants and small or larger consortia are allowed for Pathfinder Challenges only."
+      ],
+      "exclusions_text": []
+    },
+    "economics": {
+      "application_fee": "UNKNOWN",
+      "equity_required": "NO",
+      "own_contribution_required": "UNKNOWN"
+    },
+    "dates": {
+      "announced_at": null,
+      "application_open_at": null,
+      "application_deadline_at": "2027-09-29",
+      "programme_start_at": null,
+      "programme_end_at": null
+    },
+    "evidence": [
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-challenges-2027_en",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary",
+          "benefit_types",
+          "canonical_url",
+          "eligibility",
+          "geography",
+          "lifecycle_status",
+          "provider_name",
+          "sector",
+          "title"
+        ]
+      },
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary",
+          "benefit_types",
+          "canonical_url",
+          "eligibility",
+          "geography",
+          "lifecycle_status",
+          "provider_name",
+          "sector",
+          "title"
+        ]
+      }
+    ],
+    "verification": {
+      "status": "PARTIALLY_VERIFIED",
+      "confidence": "HIGH",
+      "basis": "EVIDENCE_COVERAGE",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null
+    },
+    "projection": {
+      "projector_version": "opportunity-projector-v0.2",
+      "canonical": {
+        "canonical_id": "opp-f936c83ddadb99ce06e5",
+        "identity_key": "url:https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-challenges-2027_en",
+        "version": 1,
+        "status": "OPEN",
+        "created_at": "2026-12-19T23:49:43+00:00",
+        "updated_at": "2026-12-19T23:49:43+00:00",
+        "closed_at": null,
+        "promoter_version": "canonical-promoter-v0.1"
+      },
+      "aliases": {
+        "urls": [
+          "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-challenges-2027_en"
+        ],
+        "provider_titles": [
+          "european innovation council\u0000eic pathfinder challenges 2027"
+        ]
+      },
+      "unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "canonical_unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "history_versions": [
+        1
+      ],
+      "evidence_urls": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder/eic-pathfinder-challenges-2027_en"
+      ],
+      "config_references": [],
+      "field_provenance": {},
+      "provenance": [],
+      "source_kind": "EVIDENCE"
+    },
+    "lifecycle": {
+      "status": "OPEN",
+      "basis": "AUTHORITATIVE_PAGE",
+      "announced": false,
+      "base_status": "OPEN",
+      "opens_at": null,
+      "opens_at_precision": "NONE",
+      "closes_at": "2027-09-29",
+      "closes_at_precision": "DATE",
+      "content_kind": "OPPORTUNITY",
+      "is_signal": false,
+      "in_opportunity_feed": true,
+      "lifecycle_engine": "lifecycle-v2.3"
+    },
+    "timestamps": {
+      "discovered_at": "2026-12-19T23:49:43+00:00",
+      "last_changed_at": "2026-12-19T23:49:43+00:00",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null,
+      "opens_at": null,
+      "closes_at": "2027-09-29"
+    },
+    "slug": "eic-pathfinder-challenges-2027-fea77348",
+    "enrichment": {
+      "version": "public-product-v2-enrichment-1.0"
+    },
+    "summary_pl": null,
+    "freshness": {
+      "version": "freshness-v1",
+      "state": "FRESH",
+      "rule": "age<=3d",
+      "age_days": 0,
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
+      "warning": false
+    }
+  },
+  {
+    "opportunity_id": "opp-9a2a631a9f8a21036d66",
+    "title": "EIC Transition 2027",
+    "provider": {
+      "name": "European Innovation Council",
+      "provider_type": "PUBLIC_INSTITUTION"
+    },
+    "canonical_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+    "application_url": null,
+    "opportunity_types": [
+      "GRANT",
+      "MENTORING",
+      "TRAINING"
+    ],
+    "status": "OPEN",
+    "geography": {
+      "scope": "EU",
+      "eligible_countries": [],
+      "excluded_countries": [],
+      "target_markets": []
+    },
+    "benefits": [
+      {
+        "benefit_type": "CASH_GRANT",
+        "amount_min": null,
+        "amount_max": 2500000.0,
+        "currency": "EUR",
+        "description": "Non-dilutive grants of up to EUR 2.5 million plus booster grants of up to EUR 50 000, and access to Business Acceleration Services. The overall budget for the EIC Transition in 2027 is EUR 92 million."
+      }
+    ],
+    "eligibility": {
+      "applicant_types": [
+        "SME",
+        "STARTUP",
+        "COMPANY",
+        "OTHER"
+      ],
+      "end_beneficiary_types": [],
+      "legal_forms": [
+        "ANY_BUSINESS"
+      ],
+      "company_stages": [],
+      "funding_stages": [],
+      "company_age_min_months": null,
+      "company_age_max_months": null,
+      "external_funding_required": "UNKNOWN",
+      "mvp_required": "UNKNOWN",
+      "revenue_required": "UNKNOWN",
+      "for_profit_required": "UNKNOWN",
+      "sectors": [
+        "Deep-tech"
+      ],
+      "requirements_text": [
+        "Single legal entity established in a Member State or an Associated Country (start-up, SME or research performing organisation).",
+        "The proposal must build on results already achieved within an eligible project."
+      ],
+      "exclusions_text": [
+        "Larger companies are not eligible to apply as a single legal entity."
+      ]
+    },
+    "economics": {
+      "application_fee": "UNKNOWN",
+      "equity_required": "NO",
+      "own_contribution_required": "UNKNOWN"
+    },
+    "dates": {
+      "announced_at": null,
+      "application_open_at": null,
+      "application_deadline_at": "2027-09-14T17:00",
+      "programme_start_at": null,
+      "programme_end_at": null
+    },
+    "evidence": [
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+        "authority": "OFFICIAL_PUBLIC",
+        "supports": [
+          "application_deadline",
+          "benefit_summary",
+          "benefit_types",
+          "canonical_url",
+          "eligibility",
+          "geography",
+          "lifecycle_status",
+          "provider_name",
+          "sector",
+          "title"
+        ]
+      }
+    ],
+    "verification": {
+      "status": "PARTIALLY_VERIFIED",
+      "confidence": "HIGH",
+      "basis": "EVIDENCE_COVERAGE",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null
+    },
+    "projection": {
+      "projector_version": "opportunity-projector-v0.2",
+      "canonical": {
+        "canonical_id": "opp-9a2a631a9f8a21036d66",
+        "identity_key": "url:https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+        "version": 1,
+        "status": "OPEN",
+        "created_at": "2026-12-19T23:49:43+00:00",
+        "updated_at": "2026-12-19T23:49:43+00:00",
+        "closed_at": null,
+        "promoter_version": "canonical-promoter-v0.1"
+      },
+      "aliases": {
+        "urls": [
+          "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en"
+        ],
+        "provider_titles": [
+          "european innovation council\u0000eic transition 2027"
+        ]
+      },
+      "unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "canonical_unknown_fields": [
+        "application_open_at",
+        "application_url"
+      ],
+      "history_versions": [
+        1
+      ],
+      "evidence_urls": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en"
+      ],
+      "config_references": [],
+      "field_provenance": {},
+      "provenance": [],
+      "source_kind": "EVIDENCE"
+    },
+    "lifecycle": {
+      "status": "OPEN",
+      "basis": "AUTHORITATIVE_PAGE",
+      "announced": false,
+      "base_status": "OPEN",
+      "opens_at": null,
+      "opens_at_precision": "NONE",
+      "closes_at": "2027-09-14T17:00",
+      "closes_at_precision": "DATETIME",
+      "content_kind": "OPPORTUNITY",
+      "is_signal": false,
+      "in_opportunity_feed": true,
+      "lifecycle_engine": "lifecycle-v2.3"
+    },
+    "timestamps": {
+      "discovered_at": "2026-12-19T23:49:43+00:00",
+      "last_changed_at": "2026-12-19T23:49:43+00:00",
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "last_verified_at": null,
+      "opens_at": null,
+      "closes_at": "2027-09-14T17:00"
+    },
+    "slug": "eic-transition-2027-b3af21fd",
+    "enrichment": {
+      "version": "public-product-v2-enrichment-1.0"
+    },
+    "summary_pl": null,
+    "freshness": {
+      "version": "freshness-v1",
+      "state": "FRESH",
+      "rule": "age<=3d",
+      "age_days": 0,
+      "last_checked_at": "2026-12-19T23:49:43+00:00",
+      "as_of": "2026-12-20T14:29:25.222817+00:00",
       "warning": false
     }
   }

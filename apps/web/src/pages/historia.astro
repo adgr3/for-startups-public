@@ -11,7 +11,7 @@ const unconfirmed = archived.filter((i) => i.status === 'UNKNOWN');
 const inactive = archived.filter((i) => i.status !== 'UNKNOWN');
 const description = 'Archiwum możliwości: programy zamknięte lub wstrzymane oraz pozycje o niepotwierdzonym statusie. Żadna z tych pozycji nie jest prezentowana jako aktualnie otwarta.';
 ---
-<Base title="Archiwum i statusy niepotwierdzone" description={description} canonicalPath="/historia/" meta={meta} activeCount={items.filter(isActive).length}>
+<Base title="Archiwum i statusy niepotwierdzone" description={description} canonicalPath="/historia/" meta={meta}>
   <h1>Archiwum</h1>
   <p class="lede">{description}</p>
 

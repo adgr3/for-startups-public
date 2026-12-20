@@ -1,17 +1,22 @@
 ---
 import {
-  STATUS_LABELS, STATUS_HINTS, STATUS_CLASS, GEOGRAPHY_LABELS, GEOGRAPHY_PLAIN,
+  STATUS_LABELS, STATUS_CLASS, GEOGRAPHY_LABELS, GEOGRAPHY_PLAIN,
   geographyBadge, BENEFIT_LABELS,
   OPPORTUNITY_TYPE_LABELS, APPLICANT_LABELS, LEGAL_FORM_LABELS,
   COMPANY_STAGE_LABELS, FUNDING_STAGE_LABELS, TIMESTAMP_LABELS, label,
 } from '../lib/labels.js';
 import { isRealSource, unknownSet } from '../lib/catalog.js';
-import { formatDeadline, formatStamp } from '../lib/format.js';
+import { formatDate, formatDeadline, formatStamp } from '../lib/format.js';
 
 export interface Props { item: any; now?: Date; detail?: boolean; }
-const { item, now = new Date(), detail = false } = Astro.props;
+const { item, detail = false } = Astro.props;
 const unknown = unknownSet(item);
 const real = isRealSource(item);
+
+const ACTIVE = ['OPEN', 'ROLLING', 'UPCOMING', 'UPCOMING_CONFIRMED', 'EXPECTED_RECURRENCE'];
+const UPCOMING = ['UPCOMING_CONFIRMED', 'EXPECTED_RECURRENCE', 'UPCOMING'];
+const isActiveStatus = ACTIVE.includes(item.status);
+const isUpcomingStatus = UPCOMING.includes(item.status);
 
 const benefitTypesAll = [...new Set((item.benefits || [])
   .map((b: any) => b.benefit_type)
@@ -28,13 +33,46 @@ const closesPrecision = lifecycle.closes_at_precision ?? 'DATE';
 const opensAt = lifecycle.opens_at ?? item.dates?.application_open_at ?? null;
 const opensPrecision = lifecycle.opens_at_precision ?? 'DATE';
 
+const firstDate = (value: any) => {
+  const match = /^(\d{4}-\d{2}-\d{2})/.exec(String(value || '').split('|')[0].trim());
+  return match ? match[1] : null;
+};
+const closesDate = firstDate(closesAt);
+const opensDate = firstDate(opensAt);
+// A continuous recruitment carries the declared state NOT_APPLICABLE (no
+// bounded closing deadline); an open recruitment without a known deadline has
+// no date to show.
+const closesIsContinuous = closesAt === 'NOT_APPLICABLE' || item.status === 'ROLLING';
+const isExpectedRecurrence = item.status === 'EXPECTED_RECURRENCE';
+const deadlineMode = isUpcomingStatus && opensDate
+  ? 'open'
+  : closesDate && !closesIsContinuous
+    ? 'close'
+    : closesIsContinuous
+      ? 'continuous'
+      : 'none';
+const deadlineDate = deadlineMode === 'open' ? opensDate : deadlineMode === 'close' ? closesDate : null;
+const deadlinePrecision = deadlineMode === 'open' ? opensPrecision : closesPrecision;
+
 const geography = item.geography?.scope ?? 'UNKNOWN';
+const providerName = item.provider?.name && item.provider.name !== 'UNKNOWN' ? item.provider.name : null;
 const applicants = item.eligibility?.applicant_types || [];
 const legalForms = item.eligibility?.legal_forms || [];
 const stages = item.eligibility?.company_stages || [];
 const fundingStages = item.eligibility?.funding_stages || [];
 const requirements = item.eligibility?.requirements_text || [];
 const exclusions = item.eligibility?.exclusions_text || [];
+const regionKnown = !!(item.eligibility?.region && item.eligibility.region !== 'NIEUSTALONE');
+const detailUnknown: string[] = [];
+if (!opensDate && item.status !== 'ROLLING') detailUnknown.push('start naboru');
+if (!closesDate && !closesIsContinuous && item.status !== 'ROLLING') detailUnknown.push('koniec naboru');
+if (!displayBenefits.length) detailUnknown.push('korzyści');
+if (!['PAID', 'FREE'].includes(item.economics?.application_fee)) detailUnknown.push('opłata');
+if (!applicants.length) detailUnknown.push('dla kogo');
+if (!regionKnown) detailUnknown.push('region');
+if (!legalForms.length) detailUnknown.push('forma prawna');
+if (!fundingStages.length) detailUnknown.push('finansowanie');
+if (!stages.length) detailUnknown.push('etap');
 
 const stamps = item.timestamps || {};
 const freshness = item.freshness || {};
@@ -46,12 +84,12 @@ const applicationUrl = typeof item.application_url === 'string' && /^https?:\/\/
   ? item.application_url
   : null;
 
-const isUpcomingConfirmed = item.status === 'UPCOMING_CONFIRMED';
-const isExpectedRecurrence = item.status === 'EXPECTED_RECURRENCE';
-// FS-QUALITY-001 v2: a continuous recruitment carries the declared state
-// NOT_APPLICABLE (no bounded closing deadline); an open recruitment without a
-// known deadline is declared UNKNOWN and renders as “nieznany”.
-const closesIsContinuous = closesAt === 'NOT_APPLICABLE' || item.status === 'ROLLING';
+const title = item.title && item.title !== 'UNKNOWN' ? item.title : 'Program bez nazwy';
+const summary = item.summary_pl
+  || (benefitDescriptions.length > 0 ? benefitDescriptions[0] : null);
+const typeLabels = (item.opportunity_types || [])
+  .map((t: string) => label(OPPORTUNITY_TYPE_LABELS, t));
+const typeBadges = detail ? typeLabels.slice(0, 3) : typeLabels.slice(0, 1);
 
 const searchText = [
   item.title, item.summary_pl, item.provider?.name,
@@ -65,7 +103,7 @@ const searchText = [
 const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
 ---
 <article
-  class="card"
+  class={detail ? 'card card-detail' : 'card'}
   data-status={item.status}
   data-scope={geography}
   data-provider={item.provider?.name || ''}
@@ -77,65 +115,127 @@ const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
   data-opens={opensAt || ''}
   data-closes={closesAt || ''}
   data-search={searchText}
+  data-active={isActiveStatus ? '1' : '0'}
+  data-upcoming={isUpcomingStatus ? '1' : '0'}
 >
-  <div class="badges">
-    <span class={`badge ${STATUS_CLASS[item.status] || 'status-unknown'}`}>{label(STATUS_LABELS, item.status)}</span>
-    <span
-      class="badge geo-badge"
-      title="Zasięg geograficzny wynikający z kwalifikowalności"
-      set:html={geographyBadge(geography) + label(GEOGRAPHY_PLAIN, geography)}
-    />
-    {(item.opportunity_types || []).slice(0, 3).map((type: string) => (
-      <span class="badge">{label(OPPORTUNITY_TYPE_LABELS, type)}</span>
-    ))}
+  {/* Day counts are filled in the browser (Base.astro): a static build must
+      never freeze “Pozostało X dni” at the build timestamp. The date itself is
+      always printed, so the row stays truthful without JavaScript. */}
+  <div
+    class="deadline"
+    data-keep-past
+    data-countdown-until={deadlineMode === 'close' ? deadlineDate : undefined}
+    data-countdown-opens={deadlineMode === 'open' ? deadlineDate : undefined}
+  >
+    {deadlineMode === 'close' && (
+      <p class="days-line"><span class="visually-hidden">Pozostało </span><span class="days" data-countdown-days>–</span><span class="unit">dni do końca</span></p>
+    )}
+    {deadlineMode === 'open' && (
+      <p class="days-line"><span class="visually-hidden">Nabór rusza za </span><span class="days" data-countdown-days>–</span><span class="unit">dni do startu</span></p>
+    )}
+    {deadlineMode === 'continuous' && <p class="days-line continuous">Ciągły</p>}
+    {deadlineMode === 'none' && <p class="days-line none">Brak daty</p>}
+    {deadlineDate && <p class="deadline-date">{formatDeadline(deadlineDate, deadlinePrecision)}</p>}
+    {deadlineMode === 'close' && opensDate && closesDate && opensDate !== closesDate && (
+      <p class="deadline-start">od {formatDeadline(opensDate, opensPrecision)}</p>
+    )}
   </div>
 
-  {(STATUS_HINTS[item.status] || isExpectedRecurrence) && (
-    <p class="badge-hint">{STATUS_HINTS[item.status] || 'Na podstawie wcześniejszych edycji — nie jest oficjalnie ogłoszonym naborem.'}</p>
-  )}
+  <div class="row-main">
+    <h2>
+      {detail || !detailHref ? title : <a href={detailHref}>{title}</a>}
+    </h2>
+    {(detail || providerName) && (
+      <p class="provider">{providerName || 'Dostawca nieznany'}</p>
+    )}
+    {summary && <p class="summary-pl">{summary}</p>}
+    {isUpcomingStatus && (detail || isExpectedRecurrence) && (
+      <p class="hint">
+        {isExpectedRecurrence
+          ? 'Spodziewany nabór na podstawie wcześniejszych edycji — nie jest oficjalnie ogłoszonym naborem.'
+          : 'Nadchodzący nabór potwierdzony przez oficjalne źródło.'}
+      </p>
+    )}
+    <div class="badges">
+      <span class={`badge ${STATUS_CLASS[item.status] || 'status-unknown'}`}>{label(STATUS_LABELS, item.status)}</span>
+      <span
+        class="badge geo-badge"
+        title="Zasięg geograficzny wynikający z kwalifikowalności"
+        set:html={geographyBadge(geography) + label(GEOGRAPHY_PLAIN, geography)}
+      />
+      {typeBadges.map((text: string) => <span class="badge">{text}</span>)}
+    </div>
+    {!detail && (
+      <p class="freshness-line">
+        {lastChecked
+          ? `Ostatnie sprawdzenie źródła: ${formatDate(lastChecked)}`
+          : lastVerified
+            ? `Ostatnia weryfikacja: ${formatDate(lastVerified)}`
+            : discoveredAt
+              ? `Dodano: ${formatDate(discoveredAt)}`
+              : 'Brak daty sprawdzenia'}
+      </p>
+    )}
+  </div>
 
-  <h2>
-    {detail || !detailHref
-      ? (item.title && item.title !== 'UNKNOWN' ? item.title : 'Program bez nazwy')
-      : <a href={detailHref}>{item.title && item.title !== 'UNKNOWN' ? item.title : 'Program bez nazwy'}</a>}
-  </h2>
-  <p class="provider">{item.provider?.name && item.provider.name !== 'UNKNOWN' ? item.provider.name : 'Dostawca nieznany'}</p>
+  <div class="row-actions">
+    {detail ? (
+      <>
+        {applicationUrl ? (
+          <a class="btn" href={applicationUrl} target="_blank" rel="noopener noreferrer">Aplikuj</a>
+        ) : real ? (
+          <a class="btn" href={item.canonical_url} target="_blank" rel="noopener noreferrer">Oficjalne źródło</a>
+        ) : (
+          <span class="freshness">Brak potwierdzonego linku źródłowego</span>
+        )}
+        {applicationUrl && real && (
+          <a class="btn btn-secondary" href={item.canonical_url} target="_blank" rel="noopener noreferrer">Oficjalne źródło</a>
+        )}
+      </>
+    ) : (
+      <>
+        {real ? (
+          <a class="btn btn-quiet" href={item.canonical_url} target="_blank" rel="noopener noreferrer">Oficjalne źródło</a>
+        ) : applicationUrl ? (
+          <a class="btn btn-quiet" href={applicationUrl} target="_blank" rel="noopener noreferrer">Aplikuj</a>
+        ) : (
+          <span class="freshness">Brak potwierdzonego linku źródłowego</span>
+        )}
+        {detailHref && <a class="details-link" href={detailHref}>Szczegóły</a>}
+      </>
+    )}
+    {detail && (
+      <span class="freshness">
+        {lastVerified
+          ? `Ostatnia weryfikacja: ${formatStamp(lastVerified)}`
+          : lastChecked
+            ? `Ostatnie sprawdzenie źródła: ${formatStamp(lastChecked)}`
+            : discoveredAt
+              ? `Dodano: ${formatStamp(discoveredAt)}`
+              : 'Brak daty sprawdzenia'}
+        {unknown.has('canonical_url') ? ' · źródło nieustalone' : ''}
+      </span>
+    )}
+  </div>
 
-  {item.summary_pl
-    ? <p class="summary-pl">{item.summary_pl}</p>
-    : benefitDescriptions.length > 0 && <p class="summary-pl">{benefitDescriptions[0]}</p>}
-
-  {/* Countdowns are computed in the browser: a static build must never freeze
-      “Pozostało X dni” at the build timestamp. The date itself is always shown
-      in the facts list, so the page stays truthful without JavaScript. */}
-  {(isUpcomingConfirmed || isExpectedRecurrence) && opensAt && (
-    <p class={`countdown ${isExpectedRecurrence ? 'expected' : ''}`} data-countdown-opens={opensAt}>
-      {isExpectedRecurrence
-        ? <>Spodziewany nabór — historycznie za <span data-countdown-days>—</span> dni (nieoficjalne)</>
-        : <>Nabór rusza za <span data-countdown-days>—</span> dni</>}
-    </p>
-  )}
-  {!isExpectedRecurrence && closesAt && !closesIsContinuous && item.status !== 'CLOSED' && (
-    <p class="countdown" data-countdown-until={closesAt}>
-      Pozostało <span data-countdown-days>—</span> dni na złożenie wniosku
-    </p>
-  )}
-  {isExpectedRecurrence && !opensAt && (
-    <p class="countdown expected">Termin otwarcia nieznany — na podstawie wcześniejszych edycji</p>
-  )}
-
+  {detail && (
+    <>
   <dl class="facts">
-    <dt>Start naboru</dt>
-    <dd>{opensAt
-      ? <span>{formatDeadline(opensAt, opensPrecision)}</span>
-      : (item.status === 'ROLLING' ? <span>ciągły</span> : <span class="unknown">nieznany</span>)}</dd>
+    {(opensAt || item.status === 'ROLLING') && (
+      <><dt>Start naboru</dt>
+      <dd>{opensAt
+        ? <span>{formatDeadline(opensAt, opensPrecision)}</span>
+        : <span>ciągły</span>}</dd></>
+    )}
 
-    <dt>Koniec naboru</dt>
-    <dd>{closesAt
-      ? (closesIsContinuous
-        ? <span title="Nabór ciągły — bez terminu granicznego (stan NOT_APPLICABLE)">ciągły nabór</span>
-        : <span>{formatDeadline(closesAt, closesPrecision)}</span>)
-      : (item.status === 'ROLLING' ? <span>ciągły</span> : <span class="unknown">nieznany</span>)}</dd>
+    {(closesAt || item.status === 'ROLLING') && (
+      <><dt>Koniec naboru</dt>
+      <dd>{closesAt
+        ? (closesIsContinuous
+          ? <span title="Nabór ciągły — bez terminu granicznego (stan NOT_APPLICABLE)">ciągły nabór</span>
+          : <span>{formatDeadline(closesAt, closesPrecision)}</span>)
+        : <span>ciągły</span>}</dd></>
+    )}
 
     {item.dates?.deadline_conflict && (
       <><dt>Rozbieżność terminu</dt>
@@ -148,44 +248,59 @@ const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
       </dd></>
     )}
 
-    <dt>Korzyści</dt>
-    <dd>{displayBenefits.length ? displayBenefits.map((b: string) => label(BENEFIT_LABELS, b)).join(', ') : <span class="unknown">nieznane</span>}</dd>
+    {displayBenefits.length > 0 && (
+      <><dt>Korzyści</dt>
+      <dd>{displayBenefits.map((b: string) => label(BENEFIT_LABELS, b)).join(', ')}</dd></>
+    )}
 
-    <dt>Opłata</dt>
-    <dd>{item.economics?.application_fee === 'PAID'
-      ? (item.economics?.application_fee_details || 'płatna')
-      : item.economics?.application_fee === 'FREE'
-        ? 'bezpłatna'
-        : <span class="unknown">nieznana{item.economics?.application_fee_reason ? ` — ${item.economics.application_fee_reason}` : ''}</span>}</dd>
+    {['PAID', 'FREE'].includes(item.economics?.application_fee) && (
+      <><dt>Opłata</dt>
+      <dd>{item.economics.application_fee === 'PAID'
+        ? (item.economics?.application_fee_details || 'płatna')
+        : 'bezpłatna'}</dd></>
+    )}
 
-    <dt>Dla kogo</dt>
-    <dd>{applicants.length ? applicants.map((a: string) => label(APPLICANT_LABELS, a)).join(', ') : <span class="unknown">nieznane</span>}</dd>
+    {applicants.length > 0 && (
+      <><dt>Dla kogo</dt>
+      <dd>{applicants.map((a: string) => label(APPLICANT_LABELS, a)).join(', ')}</dd></>
+    )}
 
-    <dt>Region</dt>
-    <dd>{item.eligibility?.region && item.eligibility.region !== 'NIEUSTALONE'
-      ? item.eligibility.region
-      : <span class="unknown">nieustalony{item.eligibility?.region_reason ? ` — ${item.eligibility.region_reason}` : ''}</span>}</dd>
+    {regionKnown && (
+      <><dt>Region</dt>
+      <dd>{item.eligibility.region}</dd></>
+    )}
 
-    <dt>Forma prawna</dt>
-    <dd>{legalForms.length ? legalForms.map((l: string) => label(LEGAL_FORM_LABELS, l)).join(', ') : <span class="unknown">nieznana{item.eligibility?.legal_form_reason ? ` — ${item.eligibility.legal_form_reason}` : ''}</span>}</dd>
+    {legalForms.length > 0 && (
+      <><dt>Forma prawna</dt>
+      <dd>{legalForms.map((l: string) => label(LEGAL_FORM_LABELS, l)).join(', ')}</dd></>
+    )}
 
-    <dt>Finansowanie</dt>
-    <dd>{fundingStages.length ? fundingStages.map((f: string) => label(FUNDING_STAGE_LABELS, f)).join(', ') : <span class="unknown">nieznane</span>}</dd>
+    {fundingStages.length > 0 && (
+      <><dt>Finansowanie</dt>
+      <dd>{fundingStages.map((f: string) => label(FUNDING_STAGE_LABELS, f)).join(', ')}</dd></>
+    )}
 
-    <dt>Etap</dt>
-    <dd>{stages.length ? stages.map((s: string) => label(COMPANY_STAGE_LABELS, s)).join(', ') : <span class="unknown">nieznany</span>}</dd>
+    {stages.length > 0 && (
+      <><dt>Etap</dt>
+      <dd>{stages.map((s: string) => label(COMPANY_STAGE_LABELS, s)).join(', ')}</dd></>
+    )}
   </dl>
+
+  {detailUnknown.length > 0 && (
+    <p class="unknown-line">Źródło nie podaje: {detailUnknown.join(', ')}.</p>
+  )}
 
   {requirements.length > 0 && (
     <details>
       <summary>Kryteria i wymagania</summary>
       <ul>{requirements.map((r: string) => <li>{r}</li>)}</ul>
-      {exclusions.length > 0 && (
-        <>
-          <summary>Wyłączenia</summary>
-          <ul>{exclusions.map((r: string) => <li>{r}</li>)}</ul>
-        </>
-      )}
+    </details>
+  )}
+
+  {exclusions.length > 0 && (
+    <details>
+      <summary>Wyłączenia</summary>
+      <ul>{exclusions.map((r: string) => <li>{r}</li>)}</ul>
     </details>
   )}
 
@@ -195,30 +310,6 @@ const detailHref = item.slug ? `/opportunities/${item.slug}/` : null;
       {freshness.last_checked_at ? ` (${formatStamp(freshness.last_checked_at)})` : ''}.
     </p>
   )}
-
-  <div class="card-actions">
-    {applicationUrl ? (
-      <a class="btn" href={applicationUrl} target="_blank" rel="noopener noreferrer">Aplikuj ↗</a>
-    ) : real ? (
-      <a class="btn" href={item.canonical_url} target="_blank" rel="noopener noreferrer">Oficjalne źródło ↗</a>
-    ) : (
-      <span class="unknown">Brak potwierdzonego linku źródłowego</span>
-    )}
-    {applicationUrl && real && (
-      <a class="btn btn-secondary" href={item.canonical_url} target="_blank" rel="noopener noreferrer">Źródło ↗</a>
-    )}
-    {detailHref && !detail && (
-      <a class="btn btn-secondary" href={detailHref}>Szczegóły →</a>
-    )}
-    <span class="freshness">
-      {lastVerified
-        ? `Ostatnia weryfikacja: ${formatStamp(lastVerified)}`
-        : lastChecked
-          ? `Ostatnie sprawdzenie źródła: ${formatStamp(lastChecked)}`
-          : discoveredAt
-            ? `Dodano: ${formatStamp(discoveredAt)}`
-            : 'Brak daty sprawdzenia'}
-      {unknown.has('canonical_url') ? ' · źródło nieustalone' : ''}
-    </span>
-  </div>
+    </>
+  )}
 </article>

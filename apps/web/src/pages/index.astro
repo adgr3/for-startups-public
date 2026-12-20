@@ -5,12 +5,40 @@ import {
   loadCatalog, isActive, isUpcoming, supportedValues, SORTS, TYPE_GROUPS,
 } from '../lib/catalog.js';
 import { GEOGRAPHY_PLAIN, OPPORTUNITY_TYPE_LABELS, STATUS_LABELS, label } from '../lib/labels.js';
+import { formatDeadline, formatStamp, nextDailyRun } from '../lib/format.js';
 
 const { items, meta, loaded } = loadCatalog();
 const now = new Date();
 const active = items.filter(isActive);
 const upcoming = active.filter(isUpcoming);
 const openNow = active.filter((i) => !isUpcoming(i));
+
+const firstDate = (value: any) => {
+  const match = /^(\d{4}-\d{2}-\d{2})/.exec(String(value || '').split('|')[0].trim());
+  return match ? match[1] : null;
+};
+const daysUntil = (value: any) => {
+  const day = firstDate(value);
+  if (!day) return null;
+  const due = Date.UTC(Number(day.slice(0, 4)), Number(day.slice(5, 7)) - 1, Number(day.slice(8, 10)));
+  const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((due - today) / 86400000);
+};
+// The three headline numbers are recomputed in the browser (Base.astro), so a
+// page built yesterday still counts today's days correctly.
+const endsSoon = active.filter((i) => {
+  const days = daysUntil(i.lifecycle?.closes_at ?? i.dates?.application_deadline_at);
+  return days !== null && days >= 0 && days <= 30;
+}).length;
+const nearest = openNow
+  .map((item) => ({
+    item,
+    closes: firstDate(item.lifecycle?.closes_at ?? item.dates?.application_deadline_at),
+    precision: item.lifecycle?.closes_at_precision || 'DATE',
+  }))
+  .filter((row) => row.closes)
+  .sort((a, b) => (a.closes < b.closes ? -1 : a.closes > b.closes ? 1 : 0))
+  .slice(0, 4);
 
 const geoOptions = supportedValues(active, 'geo');
 const typeOptions = supportedValues(active, 'type');
@@ -33,15 +61,52 @@ const ENTITY_FILTER_LABELS = { jdg: 'JDG', company: 'spółka' };
 const FUNDING_FILTER_LABELS = { bootstrap: 'bootstrap', funded: 'z finansowaniem' };
 
 const catalogLoaded = loaded;
+const generatedAt = typeof meta.generated_at === 'string' ? meta.generated_at : null;
+const generatedStamp = formatStamp(generatedAt);
+const nextRun = nextDailyRun(now);
+const nextRunStamp = formatStamp(nextRun.toISOString());
 const description = 'Katalog aktualnych i nadchodzących możliwości dla polskich startupów: granty, konkursy, akceleratory, kredyty chmurowe i programy korporacyjne — z datami, terminami i oficjalnymi źródłami.';
 ---
-<Base title="Aktualne i nadchodzące możliwości dla startupów" description={description} meta={meta} activeCount={active.length}>
-  <h1>Katalog możliwości dla startupów</h1>
-  <p class="lede">
-    Programy, granty, akceleratory i kredyty dostępne dla polskich startupów. Dane pochodzą
-    wyłącznie z autorytatywnych źródeł wskazanych przy każdej pozycji. Godziny podajemy tylko
-    wtedy, gdy podaje je źródło.
-  </p>
+<Base title="Aktualne i nadchodzące możliwości dla startupów" description={description} meta={meta}>
+  <section class="hero">
+    <div class="hero-top">
+      <div class="hero-copy">
+        <h1>Pieniądze i programy dla startupów</h1>
+        <p class="lede">
+          Granty, konkursy, akceleratory i kredyty dla polskich startupów — każda pozycja
+          z oficjalnym źródłem i terminem.
+        </p>
+      </div>
+      {nearest.length > 0 && (
+        <aside class="nearest" aria-labelledby="najblizsze-h">
+          <h2 id="najblizsze-h">{nearest.length === 1 ? 'Najbliższy termin' : 'Najbliższe terminy'}</h2>
+          <ol class="nearest-list">
+            {nearest.map(({ item, closes, precision }) => (
+              <li class="nearest-item" data-shortcut data-countdown-until={closes}>
+                <a href={`/opportunities/${item.slug}/`}>
+                  <span class="nearest-days"><span data-countdown-days>–</span><span class="unit"> dni</span></span>
+                  <span class="nearest-name">{item.title}</span>
+                  <span class="nearest-date">{formatDeadline(closes, precision)}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </aside>
+      )}
+    </div>
+    <dl class="stats" aria-label="Stan katalogu">
+      <div><dt>Aktualne możliwości</dt><dd id="stat-active">{active.length}</dd></div>
+      <div><dt>Kończące się w 30 dni</dt><dd id="stat-soon">{endsSoon}</dd></div>
+      <div><dt>Nadchodzące</dt><dd id="stat-upcoming">{upcoming.length}</dd></div>
+    </dl>
+    <p class="stamp-line">
+      Ostatnia aktualizacja danych:{' '}
+      {generatedStamp
+        ? <time datetime={generatedAt}>{generatedStamp}</time>
+        : <span class="unknown">brak</span>}
+      {' · '}Następna planowana aktualizacja: <time datetime={nextRun.toISOString()}>{nextRunStamp}</time>
+    </p>
+  </section>
 
   {!catalogLoaded && (
     <div class="degraded">
@@ -60,7 +125,7 @@ const description = 'Katalog aktualnych i nadchodzących możliwości dla polski
 
   {active.length > 0 && (
     <>
-      <section class="controls" aria-label="Filtry katalogu">
+      <section class="controls" aria-label="Szukanie i sortowanie">
         <label class="search-field">Szukaj
           <input id="q" type="search" placeholder="np. kredyty chmurowe, AI, dotacja" autocomplete="off" />
         </label>
@@ -71,40 +136,6 @@ const description = 'Katalog aktualnych i nadchodzących możliwości dla polski
             ))}
           </select>
         </label>
-        <label>Status
-          <select id="status">
-            <option value="">Wszystkie</option>
-            {statusOptions.map((s) => <option value={s}>{label(STATUS_LABELS, s)}</option>)}
-          </select>
-        </label>
-        <label>Zasięg
-          <select id="scope">
-            <option value="">Wszystkie</option>
-            {geoOptions.map((s) => <option value={s}>{GEO_FILTER_LABELS[s] || s}</option>)}
-          </select>
-        </label>
-        <label>Rodzaj
-          <select id="type">
-            <option value="">Wszystkie</option>
-            {typeOptions.map((s) => <option value={s}>{TYPE_FILTER_LABELS[s] || label(OPPORTUNITY_TYPE_LABELS, s)}</option>)}
-          </select>
-        </label>
-        {entityOptions.length > 0 && (
-          <label>Forma
-            <select id="entity">
-              <option value="">Dowolna</option>
-              {entityOptions.map((s) => <option value={s}>{ENTITY_FILTER_LABELS[s] || s}</option>)}
-            </select>
-          </label>
-        )}
-        {fundingOptions.length > 0 && (
-          <label>Finansowanie
-            <select id="funding">
-              <option value="">Dowolne</option>
-              {fundingOptions.map((s) => <option value={s}>{FUNDING_FILTER_LABELS[s] || s}</option>)}
-            </select>
-          </label>
-        )}
       </section>
 
       <script type="application/json" id="type-groups" set:html={JSON.stringify(TYPE_GROUPS)} />
@@ -118,6 +149,45 @@ const description = 'Katalog aktualnych i nadchodzących możliwości dla polski
         <button type="button" class="chip" data-preset="ai" data-control="type" data-value="ai" aria-pressed="false">Kredyty AI / API</button>
         <button type="button" class="chip" data-preset="saas" data-control="type" data-value="saas" aria-pressed="false">Kredyty SaaS</button>
         <button type="button" class="chip chip-reset" data-preset="reset" aria-pressed="false">Wyczyść filtry</button>
+        <details class="more-filters">
+          <summary>Więcej filtrów</summary>
+          <div class="more-grid">
+          <label>Status
+            <select id="status">
+              <option value="">Wszystkie</option>
+              {statusOptions.map((s) => <option value={s}>{label(STATUS_LABELS, s)}</option>)}
+            </select>
+          </label>
+          <label>Zasięg
+            <select id="scope">
+              <option value="">Wszystkie</option>
+              {geoOptions.map((s) => <option value={s}>{GEO_FILTER_LABELS[s] || s}</option>)}
+            </select>
+          </label>
+          <label>Rodzaj
+            <select id="type">
+              <option value="">Wszystkie</option>
+              {typeOptions.map((s) => <option value={s}>{TYPE_FILTER_LABELS[s] || label(OPPORTUNITY_TYPE_LABELS, s)}</option>)}
+            </select>
+          </label>
+          {entityOptions.length > 0 && (
+            <label>Forma
+              <select id="entity">
+                <option value="">Dowolna</option>
+                {entityOptions.map((s) => <option value={s}>{ENTITY_FILTER_LABELS[s] || s}</option>)}
+              </select>
+            </label>
+          )}
+          {fundingOptions.length > 0 && (
+            <label>Finansowanie
+              <select id="funding">
+                <option value="">Dowolne</option>
+                {fundingOptions.map((s) => <option value={s}>{FUNDING_FILTER_LABELS[s] || s}</option>)}
+              </select>
+            </label>
+          )}
+          </div>
+        </details>
       </div>
 
       <p class="results-meta" id="results-meta">Wyświetlono {active.length} z {active.length} możliwości.</p>
@@ -178,12 +248,12 @@ const description = 'Katalog aktualnych i nadchodzących możliwości dla polski
               const types = (card.dataset.types || '').split(',');
               if (!(TYPE_GROUPS[type.value] || []).some((t) => types.includes(t))) return false;
             }
-            if (entity.value) {
+            if (entity && entity.value) {
               const forms = (card.dataset.legalForms || '').split(',').filter(Boolean);
               if (entity.value === 'jdg' && !forms.includes('JDG')) return false;
               if (entity.value === 'company' && !forms.some((f) => ['SP_Z_OO', 'PSA', 'SA', 'OTHER_COMPANY'].includes(f))) return false;
             }
-            if (funding.value) {
+            if (funding && funding.value) {
               const stages = (card.dataset.funding || '').split(',').filter(Boolean);
               const external = card.dataset.externalFunding;
               const funded = ['PRE_SEED', 'SEED', 'SERIES_A', 'SERIES_B', 'SERIES_C_PLUS'];

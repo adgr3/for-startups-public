@@ -1,14 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import OpportunityCard from '../../components/OpportunityCard.astro';
-import { loadCatalog, isActive } from '../../lib/catalog.js';
+import { loadCatalog } from '../../lib/catalog.js';
 import {
   STATUS_LABELS, STATUS_HINTS, STATUS_CLASS, GEOGRAPHY_LABELS, GEOGRAPHY_PLAIN,
   geographyBadge, BENEFIT_LABELS,
   OPPORTUNITY_TYPE_LABELS, APPLICANT_LABELS, LEGAL_FORM_LABELS,
   COMPANY_STAGE_LABELS, FUNDING_STAGE_LABELS, TIMESTAMP_LABELS, label,
 } from '../../lib/labels.js';
-import { formatDeadline, formatStamp, daysRemaining, startsInDays } from '../../lib/format.js';
+import { formatDeadline, formatStamp } from '../../lib/format.js';
 
 export async function getStaticPaths() {
   const { items } = loadCatalog();
@@ -21,19 +21,106 @@ const { item } = Astro.props;
 // The detail page shares the site header, so it must carry the same catalog
 // stamp and active count as the index — otherwise the header states
 // "Aktualne możliwości: 0" and "Ostatnia aktualizacja danych: brak".
-const { items: allItems, meta } = loadCatalog();
-const activeCount = allItems.filter(isActive).length;
+const { meta } = loadCatalog();
 const now = new Date();
 const lifecycle = item.lifecycle || {};
 const closesAt = lifecycle.closes_at ?? item.dates?.application_deadline_at ?? null;
 const opensAt = lifecycle.opens_at ?? item.dates?.application_open_at ?? null;
-const remaining = daysRemaining(closesAt, now);
-const startsIn = startsInDays(opensAt, now);
+const firstDate = (value: any) => {
+  const match = /^(\d{4}-\d{2}-\d{2})/.exec(String(value || '').split('|')[0].trim());
+  return match ? match[1] : null;
+};
+const closesDate = firstDate(closesAt);
+const opensDate = firstDate(opensAt);
+const isUpcoming = ['UPCOMING_CONFIRMED', 'EXPECTED_RECURRENCE', 'UPCOMING'].includes(item.status);
+const isContinuous = closesAt === 'NOT_APPLICABLE' || item.status === 'ROLLING';
+const deadlineMode = isUpcoming && opensDate
+  ? 'open'
+  : closesDate && !isContinuous
+    ? 'close'
+    : isContinuous
+      ? 'continuous'
+      : 'none';
+const deadlineDate = deadlineMode === 'open' ? opensDate : deadlineMode === 'close' ? closesDate : null;
+const deadlinePrecision = deadlineMode === 'open'
+  ? (lifecycle.opens_at_precision || 'DATE')
+  : (lifecycle.closes_at_precision || 'DATE');
 const stamps = item.timestamps || {};
 const applicationUrl = typeof item.application_url === 'string' && /^https?:\/\//.test(item.application_url)
   ? item.application_url : null;
 const officialUrl = typeof item.canonical_url === 'string' && /^https?:\/\//.test(item.canonical_url)
   ? item.canonical_url : null;
+
+// Known facts become table rows; fields the source does not provide are
+// collected into one closing sentence instead of a wall of "nieznane" rows.
+const providerName = item.provider?.name && item.provider.name !== 'UNKNOWN' ? item.provider.name : null;
+const benefitLabels = [...new Set((item.benefits || []).map((b) => label(BENEFIT_LABELS, b.benefit_type)))];
+const benefitDescriptions = (item.benefits || []).map((b) => b.description).filter(Boolean);
+const applicantTypes = item.eligibility?.applicant_types || [];
+const regionKnown = !!(item.eligibility?.region && item.eligibility.region !== 'NIEUSTALONE');
+const legalForms = item.eligibility?.legal_forms || [];
+const companyStages = item.eligibility?.company_stages || [];
+const fundingStages = item.eligibility?.funding_stages || [];
+const sectors = item.eligibility?.sectors || [];
+const requirements = item.eligibility?.requirements_text || [];
+const exclusions = item.eligibility?.exclusions_text || [];
+
+const esc = (value) => String(value)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const rows = [];
+const unknownFields = [];
+const addRow = (labelText, value) => {
+  const text = Array.isArray(value) ? value.filter(Boolean).join(', ') : value;
+  if (text) rows.push({ label: labelText, html: esc(text) });
+  else unknownFields.push(labelText.toLowerCase().replace(/\s*\(.*?\)\s*/g, ''));
+};
+const addListRow = (labelText, values) => {
+  if (values.length) {
+    rows.push({ label: labelText, html: '<ul>' + values.map((v) => '<li>' + esc(v) + '</li>').join('') + '</ul>' });
+  } else {
+    unknownFields.push(labelText.toLowerCase());
+  }
+};
+
+addRow('Dostawca', providerName);
+addRow('Zasięg geograficzny', label(GEOGRAPHY_PLAIN, item.geography?.scope || 'UNKNOWN'));
+addRow('Status życia cyklu', `${label(STATUS_LABELS, item.status)}${STATUS_HINTS[item.status] ? ` — ${STATUS_HINTS[item.status]}` : ''}`);
+addRow('Start naboru', opensAt
+  ? formatDeadline(opensAt, lifecycle.opens_at_precision || 'DATE')
+  : (item.status === 'ROLLING' ? 'ciągły' : null));
+addRow('Koniec naboru', closesAt
+  ? (isContinuous ? 'ciągły nabór' : formatDeadline(closesAt, lifecycle.closes_at_precision || 'DATE'))
+  : (item.status === 'ROLLING' ? 'ciągły' : null));
+addRow('Korzyści', benefitLabels);
+addRow('Opis korzyści (źródło)', benefitDescriptions.join(' '));
+addRow('Udziały', item.economics?.equity_required === 'YES'
+  ? 'tak — inwestycja za udziały'
+  : item.economics?.equity_required === 'NO' ? 'nie' : null);
+addRow('Opłata', item.economics?.application_fee === 'PAID'
+  ? (item.economics?.application_fee_details || 'płatna')
+  : item.economics?.application_fee === 'FREE' ? 'bezpłatna' : null);
+addRow('Dla kogo', applicantTypes.map((a) => label(APPLICANT_LABELS, a)));
+addRow('Region', regionKnown ? item.eligibility.region : null);
+addRow('Forma prawna', legalForms.map((l) => label(LEGAL_FORM_LABELS, l)));
+addRow('Etap firmy', companyStages.map((s) => label(COMPANY_STAGE_LABELS, s)));
+addRow('Finansowanie', fundingStages.map((f) => label(FUNDING_STAGE_LABELS, f)));
+addRow('Sektory', sectors);
+addListRow('Wymagania', requirements);
+addListRow('Wyłączenia', exclusions);
+addRow(label(TIMESTAMP_LABELS, 'discovered_at'), stamps.discovered_at ? formatStamp(stamps.discovered_at) : null);
+const lastCheckedAt = stamps.last_checked_at || item.freshness?.last_checked_at || item.verification?.last_checked_at || null;
+addRow(label(TIMESTAMP_LABELS, 'last_checked_at'), lastCheckedAt ? formatStamp(lastCheckedAt) : null);
+addRow(label(TIMESTAMP_LABELS, 'last_verified_at'), stamps.last_verified_at ? formatStamp(stamps.last_verified_at) : null);
+addRow(label(TIMESTAMP_LABELS, 'last_changed_at'), stamps.last_changed_at ? formatStamp(stamps.last_changed_at) : null);
+addRow('Pewność danych', item.verification?.status
+  ? `${item.verification.status} · ${item.verification.confidence}` : null);
+const freshnessText = [
+  item.freshness?.state,
+  typeof item.freshness?.age_days === 'number' ? `sprawdzono ${item.freshness.age_days} dni temu` : null,
+  item.freshness?.warning ? 'dane mogą być nieaktualne' : null,
+  item.freshness?.last_checked_at ? formatStamp(item.freshness.last_checked_at) : null,
+].filter(Boolean).join(' · ');
+addRow('Świeżość danych', freshnessText || null);
 
 const title = `${item.title} — ${label(STATUS_LABELS, item.status)}`;
 const description = (item.summary_pl
@@ -51,7 +138,7 @@ const jsonLd = {
   validThrough: item.dates?.application_deadline_at || undefined,
 };
 ---
-<Base title={title} description={description} canonicalPath={`/opportunities/${item.slug}/`} meta={meta} activeCount={activeCount} jsonLd={jsonLd}>
+<Base title={title} description={description} canonicalPath={`/opportunities/${item.slug}/`} meta={meta} jsonLd={jsonLd}>
   <p class="back-link"><a href="/">← Wróć do katalogu</a></p>
   <h1>{item.title && item.title !== 'UNKNOWN' ? item.title : 'Program bez nazwy'}</h1>
 
@@ -70,46 +157,49 @@ const jsonLd = {
       oficjalnie ogłoszony nabór. Nie podajemy terminu, którego źródło nie ogłosiło.
     </div>
   )}
-  {lifecycle.basis === 'AUTHORITATIVE_ANNOUNCEMENT' && (
+  {lifecycle.basis === 'AUTHORITATIVE_ANNOUNCEMENT' && isUpcoming && (
     <div class="countdown" style="margin-bottom:14px">Termin otwarcia ogłoszony przez oficjalne źródło.</div>
   )}
+
+  <div class="detail-hero">
+    <div
+      class="deadline"
+      data-keep-past
+      data-countdown-until={deadlineMode === 'close' ? deadlineDate : undefined}
+      data-countdown-opens={deadlineMode === 'open' ? deadlineDate : undefined}
+    >
+      {deadlineMode === 'close' && (
+        <p class="days-line"><span class="visually-hidden">Pozostało </span><span class="days" data-countdown-days>–</span><span class="unit">dni na złożenie wniosku</span></p>
+      )}
+      {deadlineMode === 'open' && (
+        <p class="days-line"><span class="visually-hidden">Nabór rusza za </span><span class="days" data-countdown-days>–</span><span class="unit">dni</span></p>
+      )}
+      {deadlineMode === 'continuous' && <p class="days-line continuous">Nabór ciągły</p>}
+      {deadlineMode === 'none' && <p class="days-line none">Brak terminu</p>}
+      {deadlineDate && <p class="deadline-date">{formatDeadline(deadlineDate, deadlinePrecision)}</p>}
+    </div>
+    <div class="card-actions">
+      {applicationUrl && (
+        <a class="btn" href={applicationUrl} target="_blank" rel="noopener noreferrer">Aplikuj</a>
+      )}
+      {officialUrl && (
+        <a class={applicationUrl ? 'btn btn-secondary' : 'btn'} href={officialUrl} target="_blank" rel="noopener noreferrer">Oficjalne źródło</a>
+      )}
+    </div>
+  </div>
 
   {item.summary_pl
     ? <p class="lede">{item.summary_pl}</p>
     : <p class="lede">{description}</p>}
 
-  {remaining !== null && item.status !== 'CLOSED' && (
-    <p class="countdown" style="display:inline-block">Pozostało {remaining} dni na złożenie wniosku</p>
-  )}
-  {startsIn !== null && item.status !== 'OPEN' && (
-    <p class="countdown" style="display:inline-block">Nabór rusza za {startsIn} dni</p>
-  )}
-
-  <div class="card-actions" style="margin:18px 0 26px">
-    {applicationUrl && (
-      <a class="btn" href={applicationUrl} target="_blank" rel="noopener noreferrer">Aplikuj ↗</a>
-    )}
-    {officialUrl && (
-      <a class="btn btn-secondary" href={officialUrl} target="_blank" rel="noopener noreferrer">Oficjalne źródło ↗</a>
-    )}
-  </div>
-
   <div class="detail-facts">
     <dl>
-      <dt>Dostawca</dt>
-      <dd>{item.provider?.name && item.provider.name !== 'UNKNOWN' ? item.provider.name : 'nieznany'}</dd>
-
-      <dt>Zasięg geograficzny</dt>
-      <dd>{label(GEOGRAPHY_PLAIN, item.geography?.scope || 'UNKNOWN')}</dd>
-
-      <dt>Status życia cyklu</dt>
-      <dd>{label(STATUS_LABELS, item.status)}{STATUS_HINTS[item.status] ? ` — ${STATUS_HINTS[item.status]}` : ''}</dd>
-
-      <dt>Start naboru</dt>
-      <dd>{opensAt ? formatDeadline(opensAt, lifecycle.opens_at_precision || 'DATE') : <span class="unknown">nieznany</span>}</dd>
-
-      <dt>Koniec naboru</dt>
-      <dd>{closesAt ? formatDeadline(closesAt, lifecycle.closes_at_precision || 'DATE') : <span class="unknown">nieznany</span>}</dd>
+      {rows.map((row) => (
+        <>
+          <dt>{row.label}</dt>
+          <dd set:html={row.html} />
+        </>
+      ))}
 
       {item.dates?.deadline_conflict && (
         <><dt>Rozbieżność terminu</dt>
@@ -122,95 +212,10 @@ const jsonLd = {
         </dd></>
       )}
 
-      <dt>Korzyści</dt>
-      <dd>{(item.benefits || []).length
-        ? [...new Set(item.benefits.map((b) => label(BENEFIT_LABELS, b.benefit_type)))].join(', ')
-        : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Opis korzyści (źródło)</dt>
-      <dd>{(item.benefits || []).map((b) => b.description).filter(Boolean).join(' ') || <span class="unknown">nieznany</span>}</dd>
-
-      <dt>Udziały</dt>
-      <dd>{item.economics?.equity_required === 'YES'
-        ? 'tak — inwestycja za udziały'
-        : item.economics?.equity_required === 'NO'
-          ? 'nie'
-          : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Opłata</dt>
-      <dd>{item.economics?.application_fee === 'PAID'
-        ? (item.economics?.application_fee_details || 'płatna')
-        : item.economics?.application_fee === 'FREE'
-          ? 'bezpłatna'
-          : <span class="unknown">nieznana{item.economics?.application_fee_reason ? ` — ${item.economics.application_fee_reason}` : ''}</span>}</dd>
-
-      <dt>Dla kogo</dt>
-      <dd>{(item.eligibility?.applicant_types || []).length
-        ? item.eligibility.applicant_types.map((a) => label(APPLICANT_LABELS, a)).join(', ')
-        : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Region</dt>
-      <dd>{item.eligibility?.region && item.eligibility.region !== 'NIEUSTALONE'
-        ? item.eligibility.region
-        : <span class="unknown">nieustalony{item.eligibility?.region_reason ? ` — ${item.eligibility.region_reason}` : ''}</span>}</dd>
-
-      <dt>Forma prawna</dt>
-      <dd>{(item.eligibility?.legal_forms || []).length
-        ? item.eligibility.legal_forms.map((l) => label(LEGAL_FORM_LABELS, l)).join(', ')
-        : <span class="unknown">nieznana</span>}</dd>
-
-      <dt>Etap firmy</dt>
-      <dd>{(item.eligibility?.company_stages || []).length
-        ? item.eligibility.company_stages.map((s) => label(COMPANY_STAGE_LABELS, s)).join(', ')
-        : <span class="unknown">nieznany</span>}</dd>
-
-      <dt>Finansowanie</dt>
-      <dd>{(item.eligibility?.funding_stages || []).length
-        ? item.eligibility.funding_stages.map((f) => label(FUNDING_STAGE_LABELS, f)).join(', ')
-        : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Sektory</dt>
-      <dd>{(item.eligibility?.sectors || []).length
-        ? item.eligibility.sectors.join(', ')
-        : <span class="unknown">nieograniczone / nieznane</span>}</dd>
-
-      <dt>Wymagania</dt>
-      <dd>{(item.eligibility?.requirements_text || []).length
-        ? <ul>{item.eligibility.requirements_text.map((r) => <li>{r}</li>)}</ul>
-        : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Wyłączenia</dt>
-      <dd>{(item.eligibility?.exclusions_text || []).length
-        ? <ul>{item.eligibility.exclusions_text.map((r) => <li>{r}</li>)}</ul>
-        : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>{label(TIMESTAMP_LABELS, 'discovered_at')}</dt>
-      <dd>{stamps.discovered_at ? formatStamp(stamps.discovered_at) : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>{label(TIMESTAMP_LABELS, 'last_checked_at')}</dt>
-      <dd>{stamps.last_checked_at ? formatStamp(stamps.last_checked_at) : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>{label(TIMESTAMP_LABELS, 'last_verified_at')}</dt>
-      <dd>{stamps.last_verified_at ? formatStamp(stamps.last_verified_at) : <span class="unknown">nieznane</span>}</dd>
-
-      <dt>Ostatnia zmiana rekordu</dt>
-      <dd>{stamps.last_changed_at ? formatStamp(stamps.last_changed_at) : <span class="unknown">nieznana</span>}</dd>
-
-      <dt>Pewność danych</dt>
-      <dd>{item.verification?.status} · {item.verification?.confidence}</dd>
-
-      <dt>Świeżość danych</dt>
-      <dd>
-        {item.freshness?.state || 'UNKNOWN'}
-        {typeof item.freshness?.age_days === 'number' ? ` · sprawdzono ${item.freshness.age_days} dni temu` : ''}
-        {item.freshness?.warning
-          ? <span class="unknown"> · dane mogą być nieaktualne</span>
-          : ''}
-        {item.freshness?.last_checked_at
-          ? <span class="stamp-note"> · {formatStamp(item.freshness.last_checked_at)}</span>
-          : ''}
-      </dd>
     </dl>
+    {unknownFields.length > 0 && (
+      <p class="unknown-line">Źródło nie podaje: {unknownFields.join(', ')}.</p>
+    )}
   </div>
 
   <div class="section-head"><h2>Źródła i dowody</h2></div>
